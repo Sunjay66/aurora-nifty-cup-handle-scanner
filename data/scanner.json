@@ -6,18 +6,29 @@
   "universe": "NIFTY 200",
   "stocks_scanned": 200,
   "successful_stocks": 200,
-  "scan_date": "2026-11-30",
-  "data_through": "2026-11-30",
-  "last_successful_refresh": "2026-12-01T05:41:49.097575+05:30",
+  "scan_date": "2026-12-02",
+  "data_through": "2026-12-02",
+  "last_successful_refresh": "2026-12-02T14:41:46.633947+05:30",
   "active_candidates": [
     {
-      "Candidate_ID": "POWERINDIA_2026-11-30",
-      "Symbol": "POWERINDIA",
-      "Detection_Date": "2026-11-30",
-      "Last_Seen_Date": "2026-11-30",
-      "Expiry_Date": "2026-12-29",
+      "Candidate_ID": "HDFCLIFE_2026-12-02",
+      "Symbol": "HDFCLIFE",
+      "Detection_Date": "2026-12-02",
+      "Last_Seen_Date": "2026-12-02",
+      "Expiry_Date": "2026-12-31",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
+      "Days_Since_Detection": 0,
+      "Days_Remaining": 30
+    },
+    {
+      "Candidate_ID": "NYKAA_2026-12-02",
+      "Symbol": "NYKAA",
+      "Detection_Date": "2026-12-02",
+      "Last_Seen_Date": "2026-12-02",
+      "Expiry_Date": "2026-12-31",
+      "Status": "ACTIVE",
+      "Current_Stage": "NEAR BREAKOUT",
       "Days_Since_Detection": 0,
       "Days_Remaining": 30
     },
@@ -25,12 +36,12 @@
       "Candidate_ID": "PATANJALI_2026-11-27",
       "Symbol": "PATANJALI",
       "Detection_Date": "2026-11-27",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-26",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 3,
-      "Days_Remaining": 27
+      "Days_Since_Detection": 5,
+      "Days_Remaining": 25
     },
     {
       "Candidate_ID": "TATACAP_2026-11-27",
@@ -40,8 +51,8 @@
       "Expiry_Date": "2026-12-26",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 3,
-      "Days_Remaining": 27
+      "Days_Since_Detection": 5,
+      "Days_Remaining": 25
     },
     {
       "Candidate_ID": "ADANIGREEN_2026-11-26",
@@ -51,19 +62,19 @@
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "AUROPHARMA_2026-11-26",
       "Symbol": "AUROPHARMA",
       "Detection_Date": "2026-11-26",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
+      "Current_Stage": "NEAR BREAKOUT",
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "BPCL_2026-11-26",
@@ -73,107 +84,85 @@
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "LT_2026-11-26",
       "Symbol": "LT",
       "Detection_Date": "2026-11-26",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "TVSMOTOR_2026-11-26",
       "Symbol": "TVSMOTOR",
       "Detection_Date": "2026-11-26",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "WIPRO_2026-11-26",
       "Symbol": "WIPRO",
       "Detection_Date": "2026-11-26",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-25",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 4,
-      "Days_Remaining": 26
-    },
-    {
-      "Candidate_ID": "MANKIND_2026-11-25",
-      "Symbol": "MANKIND",
-      "Detection_Date": "2026-11-25",
-      "Last_Seen_Date": "2026-11-30",
-      "Expiry_Date": "2026-12-24",
-      "Status": "ACTIVE",
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 5,
-      "Days_Remaining": 25
+      "Days_Since_Detection": 6,
+      "Days_Remaining": 24
     },
     {
       "Candidate_ID": "HCLTECH_2026-11-23",
       "Symbol": "HCLTECH",
       "Detection_Date": "2026-11-23",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-22",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 7,
-      "Days_Remaining": 23
-    },
-    {
-      "Candidate_ID": "BOSCHLTD_2026-11-20",
-      "Symbol": "BOSCHLTD",
-      "Detection_Date": "2026-11-20",
-      "Last_Seen_Date": "2026-11-30",
-      "Expiry_Date": "2026-12-19",
-      "Status": "ACTIVE",
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 10,
-      "Days_Remaining": 20
+      "Days_Since_Detection": 9,
+      "Days_Remaining": 21
     },
     {
       "Candidate_ID": "JSWSTEEL_2026-11-20",
       "Symbol": "JSWSTEEL",
       "Detection_Date": "2026-11-20",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-19",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 10,
-      "Days_Remaining": 20
+      "Days_Since_Detection": 12,
+      "Days_Remaining": 18
     },
     {
       "Candidate_ID": "LENSKART_2026-11-20",
       "Symbol": "LENSKART",
       "Detection_Date": "2026-11-20",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-19",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 10,
-      "Days_Remaining": 20
+      "Days_Since_Detection": 12,
+      "Days_Remaining": 18
     },
     {
       "Candidate_ID": "NHPC_2026-11-20",
       "Symbol": "NHPC",
       "Detection_Date": "2026-11-20",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-19",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 10,
-      "Days_Remaining": 20
+      "Days_Since_Detection": 12,
+      "Days_Remaining": 18
     },
     {
       "Candidate_ID": "ZYDUSLIFE_2026-11-19",
@@ -183,8 +172,8 @@
       "Expiry_Date": "2026-12-18",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 11,
-      "Days_Remaining": 19
+      "Days_Since_Detection": 13,
+      "Days_Remaining": 17
     },
     {
       "Candidate_ID": "HAL_2026-11-09",
@@ -194,907 +183,22 @@
       "Expiry_Date": "2026-12-08",
       "Status": "ACTIVE",
       "Current_Stage": "NEAR BREAKOUT",
-      "Days_Since_Detection": 21,
-      "Days_Remaining": 9
+      "Days_Since_Detection": 23,
+      "Days_Remaining": 7
     },
     {
       "Candidate_ID": "TCS_2026-11-06",
       "Symbol": "TCS",
       "Detection_Date": "2026-11-06",
-      "Last_Seen_Date": "2026-11-30",
+      "Last_Seen_Date": "2026-12-02",
       "Expiry_Date": "2026-12-05",
       "Status": "ACTIVE",
       "Current_Stage": "HANDLE DEVELOPING",
-      "Days_Since_Detection": 24,
-      "Days_Remaining": 6
+      "Days_Since_Detection": 26,
+      "Days_Remaining": 4
     }
   ],
   "details": {
-    "ADANIGREEN": {
-      "cup": {
-        "Left_Rim_Date": "2026-10-07",
-        "Left_Rim_Price": 1377.800048828125,
-        "Bottom_Date": "2026-10-23",
-        "Bottom_Price": 1171.0,
-        "Right_Rim_Date": "2026-11-11",
-        "Right_Rim_Price": 1479.0,
-        "Cup_Duration_Days": 35,
-        "Cup_Depth_Pct": 15.009438343685419,
-        "Rim_Difference_Pct": 7.345039017668034,
-        "Right_Rim_Ratio": 1.0734503901766803,
-        "Cup_Midpoint": 1274.4000244140625
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-11",
-        "Handle_Low_Date": "2026-11-30",
-        "Handle_Low": 1274.800048828125,
-        "Handle_Depth_Pct": 13.80662279728702,
-        "Sessions_After_Rim": 12,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 1493.79
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.42,
-          "Volume": 962137
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.42,
-          "Volume": 956100
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.42,
-          "Volume": 965167
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.77,
-          "Volume": 1713782
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 0.75,
-          "Volume": 1689488
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.28,
-          "Volume": 2975692
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.85,
-          "Volume": 2068809
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.67,
-          "Volume": 1624511
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.55,
-          "Volume": 1357380
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.76,
-          "Volume": 1850373
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.5,
-          "Volume": 1227063
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.7,
-          "Volume": 1704361
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.71,
-          "Volume": 1565853
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 1.0,
-          "Volume": 2244997
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 0.9,
-          "Volume": 2006375
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 0.66,
-          "Volume": 1324321
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 0.87,
-          "Volume": 1464593
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.59,
-          "Volume": 2583182
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 1.46,
-          "Volume": 2446226
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 1.44,
-          "Volume": 2482479
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 1.13,
-          "Volume": 1991878
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 1.18,
-          "Volume": 2131495
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 1.25,
-          "Volume": 2333808
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 1.17,
-          "Volume": 2274561
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 1.13,
-          "Volume": 2221774
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 1.47,
-          "Volume": 2933725
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 2.24,
-          "Volume": 4456383
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 1.53,
-          "Volume": 3237553
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.8,
-          "Volume": 1746141
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 13.38,
-          "Volume": 29581605
-        }
-      ],
-      "Current_RVOL": 13.38
-    },
-    "TCS": {
-      "cup": {
-        "Left_Rim_Date": "2026-07-30",
-        "Left_Rim_Price": 2495.0,
-        "Bottom_Date": "2026-09-29",
-        "Bottom_Price": 2032.4000244140625,
-        "Right_Rim_Date": "2026-10-23",
-        "Right_Rim_Price": 2625.0,
-        "Cup_Duration_Days": 85,
-        "Cup_Depth_Pct": 18.54108118580912,
-        "Rim_Difference_Pct": 5.210420841683367,
-        "Right_Rim_Ratio": 1.0521042084168337,
-        "Cup_Midpoint": 2263.7000122070312
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-10-23",
-        "Handle_Low_Date": "2026-11-20",
-        "Handle_Low": 2317.0,
-        "Handle_Depth_Pct": 11.733333333333333,
-        "Sessions_After_Rim": 24,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 2651.25
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 1.99,
-          "Volume": 9150523
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 2.47,
-          "Volume": 12166634
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 1.62,
-          "Volume": 8676373
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 1.05,
-          "Volume": 5707347
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 0.74,
-          "Volume": 4174671
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.21,
-          "Volume": 6857942
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.74,
-          "Volume": 4326029
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.72,
-          "Volume": 4337081
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.42,
-          "Volume": 2540047
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.57,
-          "Volume": 3427569
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.5,
-          "Volume": 3016983
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.47,
-          "Volume": 2817192
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.59,
-          "Volume": 3488517
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.54,
-          "Volume": 3142051
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 1.15,
-          "Volume": 6767948
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 0.8,
-          "Volume": 4922308
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 0.47,
-          "Volume": 2897701
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 0.7,
-          "Volume": 4013371
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.37,
-          "Volume": 2138619
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.63,
-          "Volume": 3344738
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.37,
-          "Volume": 1802456
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.67,
-          "Volume": 3027101
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.34,
-          "Volume": 1374716
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.67,
-          "Volume": 2471096
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.84,
-          "Volume": 2960416
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 2.12,
-          "Volume": 7386320
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 1.42,
-          "Volume": 5001661
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 1.56,
-          "Volume": 5534593
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.91,
-          "Volume": 3272501
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 1.46,
-          "Volume": 5330436
-        }
-      ],
-      "Current_RVOL": 1.46
-    },
-    "BPCL": {
-      "cup": {
-        "Left_Rim_Date": "2026-09-22",
-        "Left_Rim_Price": 318.20001220703125,
-        "Bottom_Date": "2026-10-22",
-        "Bottom_Price": 275.3999938964844,
-        "Right_Rim_Date": "2026-11-11",
-        "Right_Rim_Price": 322.8999938964844,
-        "Cup_Duration_Days": 50,
-        "Cup_Depth_Pct": 13.450665200697664,
-        "Rim_Difference_Pct": 1.4770526427243393,
-        "Right_Rim_Ratio": 1.0147705264272433,
-        "Cup_Midpoint": 296.8000030517578
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-11",
-        "Handle_Low_Date": "2026-11-18",
-        "Handle_Low": 300.1000061035156,
-        "Handle_Depth_Pct": 7.061005953526897,
-        "Sessions_After_Rim": 12,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 326.1289938354492
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 1.27,
-          "Volume": 6111673
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.63,
-          "Volume": 3096084
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.5,
-          "Volume": 2432283
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.94,
-          "Volume": 4280186
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 3.9,
-          "Volume": 17973140
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 0.65,
-          "Volume": 3198575
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 1.51,
-          "Volume": 7563944
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 1.11,
-          "Volume": 5803184
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.56,
-          "Volume": 3036196
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.51,
-          "Volume": 2785508
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.52,
-          "Volume": 2802435
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.73,
-          "Volume": 3810343
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.83,
-          "Volume": 4232396
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.7,
-          "Volume": 3457657
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 3.54,
-          "Volume": 16963744
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.14,
-          "Volume": 6067714
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 1.24,
-          "Volume": 6532653
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 2.23,
-          "Volume": 12222803
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 1.26,
-          "Volume": 7395191
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.72,
-          "Volume": 4413031
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.5,
-          "Volume": 3080210
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.62,
-          "Volume": 3762847
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.91,
-          "Volume": 5555902
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.51,
-          "Volume": 3206385
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.65,
-          "Volume": 4037556
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.7,
-          "Volume": 3836171
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.66,
-          "Volume": 3672353
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.62,
-          "Volume": 3290719
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.72,
-          "Volume": 3734373
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 2.54,
-          "Volume": 13311977
-        }
-      ],
-      "Current_RVOL": 2.54
-    },
-    "POWERINDIA": {
-      "cup": {
-        "Left_Rim_Date": "2026-09-18",
-        "Left_Rim_Price": 32700.0,
-        "Bottom_Date": "2026-10-23",
-        "Bottom_Price": 25420.0,
-        "Right_Rim_Date": "2026-11-13",
-        "Right_Rim_Price": 32250.0,
-        "Cup_Duration_Days": 56,
-        "Cup_Depth_Pct": 22.262996941896024,
-        "Rim_Difference_Pct": 1.3761467889908259,
-        "Right_Rim_Ratio": 0.9862385321100917,
-        "Cup_Midpoint": 29060.0
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-13",
-        "Handle_Low_Date": "2026-11-25",
-        "Handle_Low": 29425.0,
-        "Handle_Depth_Pct": 8.759689922480622,
-        "Sessions_After_Rim": 10,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 32572.5
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 2.39,
-          "Volume": 256818
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.09,
-          "Volume": 125816
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.42,
-          "Volume": 49179
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.88,
-          "Volume": 99918
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 1.84,
-          "Volume": 211832
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 2.0,
-          "Volume": 242634
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.86,
-          "Volume": 111911
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 1.44,
-          "Volume": 190268
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.93,
-          "Volume": 125493
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.53,
-          "Volume": 72926
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.84,
-          "Volume": 103177
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.68,
-          "Volume": 84218
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.71,
-          "Volume": 85103
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 1.49,
-          "Volume": 180043
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 1.66,
-          "Volume": 209207
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.56,
-          "Volume": 209428
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 1.07,
-          "Volume": 151631
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.64,
-          "Volume": 234335
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 1.76,
-          "Volume": 267584
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 5.75,
-          "Volume": 892554
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 1.0,
-          "Volume": 194813
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.91,
-          "Volume": 173952
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.91,
-          "Volume": 177121
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.59,
-          "Volume": 118052
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.77,
-          "Volume": 155321
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.61,
-          "Volume": 120705
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.91,
-          "Volume": 175907
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.46,
-          "Volume": 90298
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.45,
-          "Volume": 86481
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 0.82,
-          "Volume": 155311
-        }
-      ],
-      "Current_RVOL": 0.82
-    },
-    "WIPRO": {
-      "cup": {
-        "Left_Rim_Date": "2026-07-30",
-        "Left_Rim_Price": 191.33999633789062,
-        "Bottom_Date": "2026-09-29",
-        "Bottom_Price": 156.7899932861328,
-        "Right_Rim_Date": "2026-11-11",
-        "Right_Rim_Price": 202.0,
-        "Cup_Duration_Days": 104,
-        "Cup_Depth_Pct": 18.0568640707745,
-        "Rim_Difference_Pct": 5.571236472318464,
-        "Right_Rim_Ratio": 1.0557123647231845,
-        "Cup_Midpoint": 174.06499481201172
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-11",
-        "Handle_Low_Date": "2026-11-19",
-        "Handle_Low": 180.25,
-        "Handle_Depth_Pct": 10.767326732673267,
-        "Sessions_After_Rim": 12,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 204.02
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.54,
-          "Volume": 12024850
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 3.32,
-          "Volume": 74272384
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.62,
-          "Volume": 15779196
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 1.5,
-          "Volume": 37817191
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 1.72,
-          "Volume": 45943939
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 0.98,
-          "Volume": 27680351
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.39,
-          "Volume": 11406128
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.73,
-          "Volume": 21452557
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.64,
-          "Volume": 19213068
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.56,
-          "Volume": 16868987
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 1.26,
-          "Volume": 28869751
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.64,
-          "Volume": 14998220
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.36,
-          "Volume": 8431185
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.42,
-          "Volume": 9437312
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 0.54,
-          "Volume": 11793770
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 0.67,
-          "Volume": 14698313
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 0.54,
-          "Volume": 11759251
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 0.7,
-          "Volume": 14637613
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.23,
-          "Volume": 4829371
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.24,
-          "Volume": 4918972
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.33,
-          "Volume": 6753046
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.83,
-          "Volume": 16660899
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.52,
-          "Volume": 8935303
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.45,
-          "Volume": 7560581
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.96,
-          "Volume": 14699793
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.77,
-          "Volume": 10550857
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.58,
-          "Volume": 7437692
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 1.79,
-          "Volume": 22755275
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 1.46,
-          "Volume": 18710401
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 1.81,
-          "Volume": 23125729
-        }
-      ],
-      "Current_RVOL": 1.81
-    },
     "PATANJALI": {
       "cup": {
         "Left_Rim_Date": "2026-09-23",
@@ -1111,24 +215,14 @@
       },
       "handle": {
         "Handle_Start_Date": "2026-11-12",
-        "Handle_Low_Date": "2026-11-30",
-        "Handle_Low": 393.5,
-        "Handle_Depth_Pct": 9.581804006750332,
-        "Sessions_After_Rim": 11,
+        "Handle_Low_Date": "2026-12-01",
+        "Handle_Low": 390.0,
+        "Handle_Depth_Pct": 10.386031925368815,
+        "Sessions_After_Rim": 13,
         "Handle_Stage": "HANDLE DEVELOPING",
         "Breakout_Level": 439.55201232910156
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.36,
-          "Volume": 2217967
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.44,
-          "Volume": 2111442
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 0.84,
@@ -1267,718 +361,20 @@
         {
           "Date": "2026-11-30",
           "RVOL": 0.31,
-          "Volume": 1326786
+          "Volume": 1328447
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 1.46,
+          "Volume": 5829530
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.75,
+          "Volume": 2897732
         }
       ],
-      "Current_RVOL": 0.31
-    },
-    "MANKIND": {
-      "cup": {
-        "Left_Rim_Date": "2026-09-29",
-        "Left_Rim_Price": 2559.0,
-        "Bottom_Date": "2026-10-23",
-        "Bottom_Price": 2196.10009765625,
-        "Right_Rim_Date": "2026-11-09",
-        "Right_Rim_Price": 2705.0,
-        "Cup_Duration_Days": 41,
-        "Cup_Depth_Pct": 14.18131701226065,
-        "Rim_Difference_Pct": 5.705353653771004,
-        "Right_Rim_Ratio": 1.05705353653771,
-        "Cup_Midpoint": 2377.550048828125
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-09",
-        "Handle_Low_Date": "2026-11-19",
-        "Handle_Low": 2584.0,
-        "Handle_Depth_Pct": 4.473197781885398,
-        "Sessions_After_Rim": 13,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 2732.05
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 1.07,
-          "Volume": 645492
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.48,
-          "Volume": 889731
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 1.97,
-          "Volume": 1228705
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.37,
-          "Volume": 246631
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 1.07,
-          "Volume": 649740
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.12,
-          "Volume": 679106
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 1.65,
-          "Volume": 1025428
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 4.67,
-          "Volume": 3030899
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 1.39,
-          "Volume": 1086410
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.89,
-          "Volume": 728540
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.9,
-          "Volume": 681497
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.62,
-          "Volume": 448020
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 1.06,
-          "Volume": 770948
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.89,
-          "Volume": 655420
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 0.5,
-          "Volume": 377293
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 0.36,
-          "Volume": 274574
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 2.05,
-          "Volume": 1515775
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.06,
-          "Volume": 844724
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.51,
-          "Volume": 424106
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.59,
-          "Volume": 494743
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.51,
-          "Volume": 427083
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.39,
-          "Volume": 324556
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.43,
-          "Volume": 341887
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.28,
-          "Volume": 209593
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.61,
-          "Volume": 455854
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.24,
-          "Volume": 177934
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.5,
-          "Volume": 358633
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.41,
-          "Volume": 277050
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.73,
-          "Volume": 399155
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 2.93,
-          "Volume": 1492509
-        }
-      ],
-      "Current_RVOL": 2.93
-    },
-    "LENSKART": {
-      "cup": {
-        "Left_Rim_Date": "2026-09-18",
-        "Left_Rim_Price": 725.0,
-        "Bottom_Date": "2026-10-23",
-        "Bottom_Price": 615.2000122070312,
-        "Right_Rim_Date": "2026-11-05",
-        "Right_Rim_Price": 762.75,
-        "Cup_Duration_Days": 48,
-        "Cup_Depth_Pct": 15.144825902478448,
-        "Rim_Difference_Pct": 5.206896551724138,
-        "Right_Rim_Ratio": 1.0520689655172413,
-        "Cup_Midpoint": 670.1000061035156
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-05",
-        "Handle_Low_Date": "2026-11-11",
-        "Handle_Low": 701.5,
-        "Handle_Depth_Pct": 8.030154047853163,
-        "Sessions_After_Rim": 15,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 770.3775
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.27,
-          "Volume": 2256389
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.25,
-          "Volume": 2022774
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.23,
-          "Volume": 1787720
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.44,
-          "Volume": 2959317
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 0.47,
-          "Volume": 2178017
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 0.57,
-          "Volume": 2487254
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 1.02,
-          "Volume": 4308854
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.77,
-          "Volume": 3296791
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 2.01,
-          "Volume": 8738982
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 1.08,
-          "Volume": 4932559
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.51,
-          "Volume": 2273901
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.79,
-          "Volume": 3375231
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 1.09,
-          "Volume": 4580287
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.71,
-          "Volume": 3038081
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 5.88,
-          "Volume": 25146928
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.69,
-          "Volume": 9220591
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 0.67,
-          "Volume": 3809078
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.95,
-          "Volume": 11143385
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.55,
-          "Volume": 2874089
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.47,
-          "Volume": 2473367
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 1.27,
-          "Volume": 6513544
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 1.36,
-          "Volume": 7271038
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.41,
-          "Volume": 2331735
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.83,
-          "Volume": 4679772
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.57,
-          "Volume": 3260264
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.96,
-          "Volume": 5570272
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.84,
-          "Volume": 4974573
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.56,
-          "Volume": 3373316
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.35,
-          "Volume": 2082428
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 7.18,
-          "Volume": 40532280
-        }
-      ],
-      "Current_RVOL": 7.18
-    },
-    "HCLTECH": {
-      "cup": {
-        "Left_Rim_Date": "2026-08-11",
-        "Left_Rim_Price": 1379.800048828125,
-        "Bottom_Date": "2026-10-07",
-        "Bottom_Price": 1172.800048828125,
-        "Right_Rim_Date": "2026-11-06",
-        "Right_Rim_Price": 1469.0,
-        "Cup_Duration_Days": 87,
-        "Cup_Depth_Pct": 15.002173697254664,
-        "Rim_Difference_Pct": 6.46470126215992,
-        "Right_Rim_Ratio": 1.0646470126215992,
-        "Cup_Midpoint": 1276.300048828125
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-06",
-        "Handle_Low_Date": "2026-11-19",
-        "Handle_Low": 1309.4000244140625,
-        "Handle_Depth_Pct": 10.864532034440947,
-        "Sessions_After_Rim": 14,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 1483.69
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 2.0,
-          "Volume": 8001609
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.55,
-          "Volume": 6571412
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.89,
-          "Volume": 3994293
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 0.94,
-          "Volume": 4277196
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 0.78,
-          "Volume": 3598919
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 0.94,
-          "Volume": 4422383
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.71,
-          "Volume": 3392943
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.93,
-          "Volume": 4548440
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.37,
-          "Volume": 1872518
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.62,
-          "Volume": 3093428
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.9,
-          "Volume": 4432267
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.45,
-          "Volume": 2207893
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.48,
-          "Volume": 2343878
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 0.5,
-          "Volume": 2366758
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 0.79,
-          "Volume": 3773180
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 0.86,
-          "Volume": 4185868
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 0.79,
-          "Volume": 3949445
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 0.72,
-          "Volume": 3607726
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.36,
-          "Volume": 1830276
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.51,
-          "Volume": 2089627
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.57,
-          "Volume": 2124094
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.85,
-          "Volume": 2929186
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.52,
-          "Volume": 1677379
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 1.12,
-          "Volume": 3500242
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 1.16,
-          "Volume": 3594840
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 1.29,
-          "Volume": 3981800
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.71,
-          "Volume": 2171047
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 1.66,
-          "Volume": 4996290
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 1.2,
-          "Volume": 3646381
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 2.08,
-          "Volume": 6485699
-        }
-      ],
-      "Current_RVOL": 2.08
-    },
-    "HAL": {
-      "cup": {
-        "Left_Rim_Date": "2026-08-17",
-        "Left_Rim_Price": 5149.89990234375,
-        "Bottom_Date": "2026-09-29",
-        "Bottom_Price": 4549.2998046875,
-        "Right_Rim_Date": "2026-11-05",
-        "Right_Rim_Price": 5119.0,
-        "Cup_Duration_Days": 80,
-        "Cup_Depth_Pct": 11.662364493393616,
-        "Rim_Difference_Pct": 0.6000097658148127,
-        "Right_Rim_Ratio": 0.9939999023418519,
-        "Cup_Midpoint": 4849.599853515625
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-05",
-        "Handle_Low_Date": "2026-11-18",
-        "Handle_Low": 4644.10009765625,
-        "Handle_Depth_Pct": 9.277200670907405,
-        "Sessions_After_Rim": 15,
-        "Handle_Stage": "PATTERN INVALIDATED",
-        "Breakout_Level": 5170.19
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 1.2,
-          "Volume": 802602
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.4,
-          "Volume": 942758
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 0.84,
-          "Volume": 583323
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 1.03,
-          "Volume": 694718
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 1.35,
-          "Volume": 907135
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.51,
-          "Volume": 1043219
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.8,
-          "Volume": 578319
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 1.43,
-          "Volume": 1046088
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.58,
-          "Volume": 443033
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.68,
-          "Volume": 509555
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.98,
-          "Volume": 699027
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.85,
-          "Volume": 584497
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 1.14,
-          "Volume": 774647
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 1.78,
-          "Volume": 1242735
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 1.28,
-          "Volume": 913480
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.6,
-          "Volume": 1168786
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 1.09,
-          "Volume": 831506
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.08,
-          "Volume": 843514
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 3.26,
-          "Volume": 2596682
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 1.0,
-          "Volume": 900759
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.49,
-          "Volume": 446223
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.51,
-          "Volume": 449126
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.6,
-          "Volume": 517433
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.67,
-          "Volume": 576125
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.58,
-          "Volume": 492812
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.53,
-          "Volume": 440368
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 1.22,
-          "Volume": 980966
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.83,
-          "Volume": 680832
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 3.0,
-          "Volume": 2412050
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 3.41,
-          "Volume": 3082712
-        }
-      ],
-      "Current_RVOL": 3.41
+      "Current_RVOL": 0.75
     },
     "JSWSTEEL": {
       "cup": {
@@ -1999,21 +395,11 @@
         "Handle_Low_Date": "2026-11-25",
         "Handle_Low": 1283.5,
         "Handle_Depth_Pct": 6.313868613138686,
-        "Sessions_After_Rim": 15,
+        "Sessions_After_Rim": 17,
         "Handle_Stage": "HANDLE DEVELOPING",
         "Breakout_Level": 1383.7
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.95,
-          "Volume": 1547603
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.61,
-          "Volume": 2610240
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 1.98,
@@ -2152,187 +538,1259 @@
         {
           "Date": "2026-11-30",
           "RVOL": 3.77,
-          "Volume": 8230003
+          "Volume": 8232913
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.78,
+          "Volume": 1931709
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.49,
+          "Volume": 1230581
         }
       ],
-      "Current_RVOL": 3.77
+      "Current_RVOL": 0.49
     },
-    "BOSCHLTD": {
+    "NHPC": {
       "cup": {
-        "Left_Rim_Date": "2026-08-31",
-        "Left_Rim_Price": 50000.0,
-        "Bottom_Date": "2026-10-09",
-        "Bottom_Price": 42675.0,
+        "Left_Rim_Date": "2026-09-09",
+        "Left_Rim_Price": 77.88999938964844,
+        "Bottom_Date": "2026-10-26",
+        "Bottom_Price": 68.79000091552734,
         "Right_Rim_Date": "2026-11-05",
-        "Right_Rim_Price": 52475.0,
-        "Cup_Duration_Days": 66,
-        "Cup_Depth_Pct": 14.649999999999999,
-        "Rim_Difference_Pct": 4.95,
-        "Right_Rim_Ratio": 1.0495,
-        "Cup_Midpoint": 46337.5
+        "Right_Rim_Price": 83.52999877929688,
+        "Cup_Duration_Days": 57,
+        "Cup_Depth_Pct": 11.68314102635682,
+        "Rim_Difference_Pct": 7.240980143592083,
+        "Right_Rim_Ratio": 1.072409801435921,
+        "Cup_Midpoint": 73.34000015258789
       },
       "handle": {
         "Handle_Start_Date": "2026-11-05",
-        "Handle_Low_Date": "2026-11-16",
-        "Handle_Low": 48370.0,
-        "Handle_Depth_Pct": 7.822772748928061,
-        "Sessions_After_Rim": 15,
+        "Handle_Low_Date": "2026-11-18",
+        "Handle_Low": 73.55999755859375,
+        "Handle_Depth_Pct": 11.935833073631287,
+        "Sessions_After_Rim": 17,
         "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 52999.75
+        "Breakout_Level": 84.36529876708984
       },
       "rvol": [
         {
-          "Date": "2026-10-15",
-          "RVOL": 0.69,
-          "Volume": 15938
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.76,
-          "Volume": 16921
-        },
-        {
           "Date": "2026-10-19",
-          "RVOL": 0.46,
-          "Volume": 10241
+          "RVOL": 1.04,
+          "Volume": 8894570
         },
         {
           "Date": "2026-10-21",
-          "RVOL": 0.82,
-          "Volume": 17623
+          "RVOL": 2.74,
+          "Volume": 22066344
         },
         {
           "Date": "2026-10-22",
-          "RVOL": 0.52,
-          "Volume": 11102
+          "RVOL": 0.82,
+          "Volume": 7051322
         },
         {
           "Date": "2026-10-23",
-          "RVOL": 0.67,
-          "Volume": 14287
+          "RVOL": 1.61,
+          "Volume": 13659037
         },
         {
           "Date": "2026-10-26",
-          "RVOL": 0.42,
-          "Volume": 8963
+          "RVOL": 0.82,
+          "Volume": 7246832
         },
         {
           "Date": "2026-10-27",
-          "RVOL": 1.28,
-          "Volume": 26960
+          "RVOL": 2.2,
+          "Volume": 19295057
         },
         {
           "Date": "2026-10-28",
-          "RVOL": 1.18,
-          "Volume": 25372
+          "RVOL": 0.93,
+          "Volume": 8763446
         },
         {
           "Date": "2026-10-29",
-          "RVOL": 1.29,
-          "Volume": 28372
+          "RVOL": 1.45,
+          "Volume": 13943198
         },
         {
           "Date": "2026-10-30",
-          "RVOL": 1.38,
-          "Volume": 31245
+          "RVOL": 1.55,
+          "Volume": 15095474
         },
         {
           "Date": "2026-11-02",
-          "RVOL": 0.9,
-          "Volume": 20408
+          "RVOL": 0.81,
+          "Volume": 8150757
         },
         {
           "Date": "2026-11-03",
-          "RVOL": 3.43,
-          "Volume": 72884
+          "RVOL": 0.72,
+          "Volume": 7167029
         },
         {
           "Date": "2026-11-04",
-          "RVOL": 2.05,
-          "Volume": 46770
+          "RVOL": 1.56,
+          "Volume": 15707654
         },
         {
           "Date": "2026-11-05",
-          "RVOL": 2.05,
-          "Volume": 49476
+          "RVOL": 5.25,
+          "Volume": 55680793
         },
         {
           "Date": "2026-11-06",
-          "RVOL": 2.71,
-          "Volume": 69081
+          "RVOL": 1.74,
+          "Volume": 22865301
         },
         {
           "Date": "2026-11-09",
-          "RVOL": 1.82,
-          "Volume": 50755
+          "RVOL": 1.25,
+          "Volume": 17190932
         },
         {
           "Date": "2026-11-11",
-          "RVOL": 1.27,
-          "Volume": 36905
+          "RVOL": 1.46,
+          "Volume": 21013755
         },
         {
           "Date": "2026-11-12",
-          "RVOL": 0.79,
-          "Volume": 23580
+          "RVOL": 0.66,
+          "Volume": 10040304
         },
         {
           "Date": "2026-11-13",
-          "RVOL": 1.08,
-          "Volume": 32620
+          "RVOL": 0.45,
+          "Volume": 7065622
         },
         {
           "Date": "2026-11-16",
-          "RVOL": 1.01,
-          "Volume": 30777
+          "RVOL": 0.66,
+          "Volume": 10038889
         },
         {
           "Date": "2026-11-17",
-          "RVOL": 0.61,
-          "Volume": 19143
+          "RVOL": 0.58,
+          "Volume": 8972139
         },
         {
           "Date": "2026-11-18",
-          "RVOL": 0.49,
-          "Volume": 15380
+          "RVOL": 0.7,
+          "Volume": 10532364
         },
         {
           "Date": "2026-11-19",
-          "RVOL": 0.91,
-          "Volume": 28887
+          "RVOL": 0.56,
+          "Volume": 8490749
         },
         {
           "Date": "2026-11-20",
-          "RVOL": 0.74,
-          "Volume": 23836
+          "RVOL": 0.54,
+          "Volume": 7800188
         },
         {
           "Date": "2026-11-23",
-          "RVOL": 0.69,
-          "Volume": 22714
+          "RVOL": 0.48,
+          "Volume": 6972122
         },
         {
           "Date": "2026-11-25",
-          "RVOL": 0.66,
-          "Volume": 21874
+          "RVOL": 0.92,
+          "Volume": 12960896
         },
         {
           "Date": "2026-11-26",
-          "RVOL": 0.47,
-          "Volume": 16025
+          "RVOL": 0.3,
+          "Volume": 4373737
         },
         {
           "Date": "2026-11-27",
-          "RVOL": 0.69,
-          "Volume": 22946
+          "RVOL": 0.31,
+          "Volume": 4173478
         },
         {
           "Date": "2026-11-30",
-          "RVOL": 6.78,
-          "Volume": 225150
+          "RVOL": 2.32,
+          "Volume": 31146613
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 1.86,
+          "Volume": 26486511
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.35,
+          "Volume": 5190029
         }
       ],
-      "Current_RVOL": 6.78
+      "Current_RVOL": 0.35
+    },
+    "TCS": {
+      "cup": {
+        "Left_Rim_Date": "2026-07-30",
+        "Left_Rim_Price": 2495.0,
+        "Bottom_Date": "2026-09-29",
+        "Bottom_Price": 2032.4000244140625,
+        "Right_Rim_Date": "2026-10-23",
+        "Right_Rim_Price": 2625.0,
+        "Cup_Duration_Days": 85,
+        "Cup_Depth_Pct": 18.54108118580912,
+        "Rim_Difference_Pct": 5.210420841683367,
+        "Right_Rim_Ratio": 1.0521042084168337,
+        "Cup_Midpoint": 2263.7000122070312
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-10-23",
+        "Handle_Low_Date": "2026-11-20",
+        "Handle_Low": 2317.0,
+        "Handle_Depth_Pct": 11.733333333333333,
+        "Sessions_After_Rim": 26,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 2651.25
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 1.62,
+          "Volume": 8676373
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 1.05,
+          "Volume": 5707347
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 0.74,
+          "Volume": 4174671
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 1.21,
+          "Volume": 6857942
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.74,
+          "Volume": 4326029
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.72,
+          "Volume": 4337081
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.42,
+          "Volume": 2540047
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.57,
+          "Volume": 3427569
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.5,
+          "Volume": 3016983
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.47,
+          "Volume": 2817192
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.59,
+          "Volume": 3488517
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 0.54,
+          "Volume": 3142051
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 1.15,
+          "Volume": 6767948
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 0.8,
+          "Volume": 4922308
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.47,
+          "Volume": 2897701
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 0.7,
+          "Volume": 4013371
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.37,
+          "Volume": 2138619
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.63,
+          "Volume": 3344738
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.37,
+          "Volume": 1802456
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.67,
+          "Volume": 3027101
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.34,
+          "Volume": 1374716
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.67,
+          "Volume": 2471096
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.84,
+          "Volume": 2960416
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 2.12,
+          "Volume": 7386320
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 1.42,
+          "Volume": 5001661
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 1.56,
+          "Volume": 5534593
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.91,
+          "Volume": 3272501
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 1.46,
+          "Volume": 5330860
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.7,
+          "Volume": 2600311
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.77,
+          "Volume": 2871669
+        }
+      ],
+      "Current_RVOL": 0.77
+    },
+    "HCLTECH": {
+      "cup": {
+        "Left_Rim_Date": "2026-08-11",
+        "Left_Rim_Price": 1379.800048828125,
+        "Bottom_Date": "2026-10-07",
+        "Bottom_Price": 1172.800048828125,
+        "Right_Rim_Date": "2026-11-06",
+        "Right_Rim_Price": 1469.0,
+        "Cup_Duration_Days": 87,
+        "Cup_Depth_Pct": 15.002173697254664,
+        "Rim_Difference_Pct": 6.46470126215992,
+        "Right_Rim_Ratio": 1.0646470126215992,
+        "Cup_Midpoint": 1276.300048828125
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-06",
+        "Handle_Low_Date": "2026-11-19",
+        "Handle_Low": 1309.4000244140625,
+        "Handle_Depth_Pct": 10.864532034440947,
+        "Sessions_After_Rim": 16,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 1483.69
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.89,
+          "Volume": 3994293
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.94,
+          "Volume": 4277196
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 0.78,
+          "Volume": 3598919
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.94,
+          "Volume": 4422383
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.71,
+          "Volume": 3392943
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.93,
+          "Volume": 4548440
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.37,
+          "Volume": 1872518
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.62,
+          "Volume": 3093428
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.9,
+          "Volume": 4432267
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.45,
+          "Volume": 2207893
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.48,
+          "Volume": 2343878
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 0.5,
+          "Volume": 2366758
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 0.79,
+          "Volume": 3773180
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 0.86,
+          "Volume": 4185868
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.79,
+          "Volume": 3949445
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 0.72,
+          "Volume": 3607726
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.36,
+          "Volume": 1830276
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.51,
+          "Volume": 2089627
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.57,
+          "Volume": 2124094
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.85,
+          "Volume": 2929186
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.52,
+          "Volume": 1677379
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 1.12,
+          "Volume": 3500242
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 1.16,
+          "Volume": 3594840
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 1.29,
+          "Volume": 3981800
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 0.71,
+          "Volume": 2171047
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 1.66,
+          "Volume": 4996290
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 1.2,
+          "Volume": 3646381
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 2.08,
+          "Volume": 6487255
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.73,
+          "Volume": 2402786
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.47,
+          "Volume": 1508885
+        }
+      ],
+      "Current_RVOL": 0.47
+    },
+    "LENSKART": {
+      "cup": {
+        "Left_Rim_Date": "2026-09-18",
+        "Left_Rim_Price": 725.0,
+        "Bottom_Date": "2026-10-23",
+        "Bottom_Price": 615.2000122070312,
+        "Right_Rim_Date": "2026-11-05",
+        "Right_Rim_Price": 762.75,
+        "Cup_Duration_Days": 48,
+        "Cup_Depth_Pct": 15.144825902478448,
+        "Rim_Difference_Pct": 5.206896551724138,
+        "Right_Rim_Ratio": 1.0520689655172413,
+        "Cup_Midpoint": 670.1000061035156
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-05",
+        "Handle_Low_Date": "2026-11-11",
+        "Handle_Low": 701.5,
+        "Handle_Depth_Pct": 8.030154047853163,
+        "Sessions_After_Rim": 17,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 770.3775
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.23,
+          "Volume": 1787720
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.44,
+          "Volume": 2959317
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 0.47,
+          "Volume": 2178017
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.57,
+          "Volume": 2487254
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 1.02,
+          "Volume": 4308854
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.77,
+          "Volume": 3296791
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 2.01,
+          "Volume": 8738982
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 1.08,
+          "Volume": 4932559
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.51,
+          "Volume": 2273901
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.79,
+          "Volume": 3375231
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 1.09,
+          "Volume": 4580287
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 0.71,
+          "Volume": 3038081
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 5.88,
+          "Volume": 25146928
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 1.69,
+          "Volume": 9220591
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.67,
+          "Volume": 3809078
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 1.95,
+          "Volume": 11143385
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.55,
+          "Volume": 2874089
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.47,
+          "Volume": 2473367
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 1.27,
+          "Volume": 6513544
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 1.36,
+          "Volume": 7271038
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.41,
+          "Volume": 2331735
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.83,
+          "Volume": 4679772
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.57,
+          "Volume": 3260264
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.96,
+          "Volume": 5570272
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 0.84,
+          "Volume": 4974573
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 0.56,
+          "Volume": 3373316
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.35,
+          "Volume": 2082428
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 7.18,
+          "Volume": 40536587
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.32,
+          "Volume": 2412118
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.25,
+          "Volume": 1870810
+        }
+      ],
+      "Current_RVOL": 0.25
+    },
+    "WIPRO": {
+      "cup": {
+        "Left_Rim_Date": "2026-07-30",
+        "Left_Rim_Price": 191.33999633789062,
+        "Bottom_Date": "2026-09-29",
+        "Bottom_Price": 156.7899932861328,
+        "Right_Rim_Date": "2026-11-11",
+        "Right_Rim_Price": 202.0,
+        "Cup_Duration_Days": 104,
+        "Cup_Depth_Pct": 18.0568640707745,
+        "Rim_Difference_Pct": 5.571236472318464,
+        "Right_Rim_Ratio": 1.0557123647231845,
+        "Cup_Midpoint": 174.06499481201172
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-11",
+        "Handle_Low_Date": "2026-11-19",
+        "Handle_Low": 180.25,
+        "Handle_Depth_Pct": 10.767326732673267,
+        "Sessions_After_Rim": 14,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 204.02
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.62,
+          "Volume": 15779196
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 1.5,
+          "Volume": 37817191
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 1.72,
+          "Volume": 45943939
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.98,
+          "Volume": 27680351
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.39,
+          "Volume": 11406128
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.73,
+          "Volume": 21452557
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.64,
+          "Volume": 19213068
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.56,
+          "Volume": 16868987
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 1.26,
+          "Volume": 28869751
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.64,
+          "Volume": 14998220
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.36,
+          "Volume": 8431185
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 0.42,
+          "Volume": 9437312
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 0.54,
+          "Volume": 11793770
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 0.67,
+          "Volume": 14698313
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.54,
+          "Volume": 11759251
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 0.7,
+          "Volume": 14637613
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.23,
+          "Volume": 4829371
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.24,
+          "Volume": 4918972
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.33,
+          "Volume": 6753046
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.83,
+          "Volume": 16660899
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.52,
+          "Volume": 8935303
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.45,
+          "Volume": 7560581
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.96,
+          "Volume": 14699793
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.77,
+          "Volume": 10550857
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 0.58,
+          "Volume": 7437692
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 1.79,
+          "Volume": 22755275
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 1.46,
+          "Volume": 18710401
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 1.81,
+          "Volume": 23133833
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.65,
+          "Volume": 8518319
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.41,
+          "Volume": 4975389
+        }
+      ],
+      "Current_RVOL": 0.41
+    },
+    "ADANIGREEN": {
+      "cup": {
+        "Left_Rim_Date": "2026-10-07",
+        "Left_Rim_Price": 1377.800048828125,
+        "Bottom_Date": "2026-10-23",
+        "Bottom_Price": 1171.0,
+        "Right_Rim_Date": "2026-11-11",
+        "Right_Rim_Price": 1479.0,
+        "Cup_Duration_Days": 35,
+        "Cup_Depth_Pct": 15.009438343685419,
+        "Rim_Difference_Pct": 7.345039017668034,
+        "Right_Rim_Ratio": 1.0734503901766803,
+        "Cup_Midpoint": 1274.4000244140625
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-11",
+        "Handle_Low_Date": "2026-12-01",
+        "Handle_Low": 1200.0999755859375,
+        "Handle_Depth_Pct": 18.857337688577587,
+        "Sessions_After_Rim": 14,
+        "Handle_Stage": "PATTERN INVALIDATED",
+        "Breakout_Level": 1493.79
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.42,
+          "Volume": 965167
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.77,
+          "Volume": 1713782
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 0.75,
+          "Volume": 1689488
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 1.28,
+          "Volume": 2975692
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.85,
+          "Volume": 2068809
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.67,
+          "Volume": 1624511
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.55,
+          "Volume": 1357380
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.76,
+          "Volume": 1850373
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.5,
+          "Volume": 1227063
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.7,
+          "Volume": 1704361
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.71,
+          "Volume": 1565853
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 1.0,
+          "Volume": 2244997
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 0.9,
+          "Volume": 2006375
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 0.66,
+          "Volume": 1324321
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.87,
+          "Volume": 1464593
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 1.59,
+          "Volume": 2583182
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 1.46,
+          "Volume": 2446226
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 1.44,
+          "Volume": 2482479
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 1.13,
+          "Volume": 1991878
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 1.18,
+          "Volume": 2131495
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 1.25,
+          "Volume": 2333808
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 1.17,
+          "Volume": 2274561
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 1.13,
+          "Volume": 2221774
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 1.47,
+          "Volume": 2933725
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 2.24,
+          "Volume": 4456383
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 1.53,
+          "Volume": 3237553
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.8,
+          "Volume": 1746141
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 13.39,
+          "Volume": 29605736
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 2.82,
+          "Volume": 10155272
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.69,
+          "Volume": 2785705
+        }
+      ],
+      "Current_RVOL": 0.69
+    },
+    "LT": {
+      "cup": {
+        "Left_Rim_Date": "2026-08-25",
+        "Left_Rim_Price": 4125.2998046875,
+        "Bottom_Date": "2026-10-13",
+        "Bottom_Price": 3592.89990234375,
+        "Right_Rim_Date": "2026-11-11",
+        "Right_Rim_Price": 4259.0,
+        "Cup_Duration_Days": 78,
+        "Cup_Depth_Pct": 12.905726312031774,
+        "Rim_Difference_Pct": 3.240981301785121,
+        "Right_Rim_Ratio": 1.0324098130178512,
+        "Cup_Midpoint": 3859.099853515625
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-11",
+        "Handle_Low_Date": "2026-11-23",
+        "Handle_Low": 4099.89990234375,
+        "Handle_Depth_Pct": 3.7356209827717777,
+        "Sessions_After_Rim": 14,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 4301.59
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 1.34,
+          "Volume": 2331147
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 1.07,
+          "Volume": 1902623
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 1.46,
+          "Volume": 2668020
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 1.07,
+          "Volume": 2021973
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.59,
+          "Volume": 1144515
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.77,
+          "Volume": 1471485
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 3.2,
+          "Volume": 6174490
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.81,
+          "Volume": 1754505
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.83,
+          "Volume": 1765873
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.98,
+          "Volume": 2056829
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 1.03,
+          "Volume": 2153031
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 1.2,
+          "Volume": 2494060
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 1.82,
+          "Volume": 3838083
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 1.53,
+          "Volume": 3396323
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 1.41,
+          "Volume": 3251721
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 1.18,
+          "Volume": 2833382
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.99,
+          "Volume": 2448016
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.64,
+          "Volume": 1585695
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.46,
+          "Volume": 1137331
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.8,
+          "Volume": 1940120
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.47,
+          "Volume": 1148593
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.88,
+          "Volume": 2071601
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.91,
+          "Volume": 2154352
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.54,
+          "Volume": 1259578
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 0.57,
+          "Volume": 1313101
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 0.52,
+          "Volume": 1202942
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.43,
+          "Volume": 998067
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 0.95,
+          "Volume": 1928378
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 1.18,
+          "Volume": 2417435
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.8,
+          "Volume": 1669174
+        }
+      ],
+      "Current_RVOL": 0.8
     },
     "TATACAP": {
       "cup": {
@@ -2350,24 +1808,14 @@
       },
       "handle": {
         "Handle_Start_Date": "2026-11-12",
-        "Handle_Low_Date": "2026-11-30",
-        "Handle_Low": 338.0,
-        "Handle_Depth_Pct": 6.629834254143646,
-        "Sessions_After_Rim": 11,
-        "Handle_Stage": "HANDLE DEVELOPING",
+        "Handle_Low_Date": "2026-12-01",
+        "Handle_Low": 336.79998779296875,
+        "Handle_Depth_Pct": 6.961329338958909,
+        "Sessions_After_Rim": 13,
+        "Handle_Stage": "PATTERN INVALIDATED",
         "Breakout_Level": 365.62
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.68,
-          "Volume": 1166280
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.58,
-          "Volume": 997682
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 1.02,
@@ -2506,10 +1954,20 @@
         {
           "Date": "2026-11-30",
           "RVOL": 0.47,
-          "Volume": 1010242
+          "Volume": 1010488
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 1.47,
+          "Volume": 2194647
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 1.39,
+          "Volume": 2076674
         }
       ],
-      "Current_RVOL": 0.47
+      "Current_RVOL": 1.39
     },
     "AUROPHARMA": {
       "cup": {
@@ -2530,21 +1988,11 @@
         "Handle_Low_Date": "2026-11-19",
         "Handle_Low": 1778.0,
         "Handle_Depth_Pct": 4.403463806602403,
-        "Sessions_After_Rim": 12,
-        "Handle_Stage": "HANDLE DEVELOPING",
+        "Sessions_After_Rim": 14,
+        "Handle_Stage": "NEAR BREAKOUT",
         "Breakout_Level": 1878.499024658203
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.88,
-          "Volume": 762099
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.91,
-          "Volume": 796734
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 0.84,
@@ -2683,364 +2131,20 @@
         {
           "Date": "2026-11-30",
           "RVOL": 1.31,
-          "Volume": 1867268
-        }
-      ],
-      "Current_RVOL": 1.31
-    },
-    "NHPC": {
-      "cup": {
-        "Left_Rim_Date": "2026-09-09",
-        "Left_Rim_Price": 77.88999938964844,
-        "Bottom_Date": "2026-10-26",
-        "Bottom_Price": 68.79000091552734,
-        "Right_Rim_Date": "2026-11-05",
-        "Right_Rim_Price": 83.52999877929688,
-        "Cup_Duration_Days": 57,
-        "Cup_Depth_Pct": 11.68314102635682,
-        "Rim_Difference_Pct": 7.240980143592083,
-        "Right_Rim_Ratio": 1.072409801435921,
-        "Cup_Midpoint": 73.34000015258789
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-05",
-        "Handle_Low_Date": "2026-11-18",
-        "Handle_Low": 73.55999755859375,
-        "Handle_Depth_Pct": 11.935833073631287,
-        "Sessions_After_Rim": 15,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 84.36529876708984
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.54,
-          "Volume": 4524987
+          "Volume": 1867379
         },
         {
-          "Date": "2026-10-16",
-          "RVOL": 2.41,
-          "Volume": 19587775
+          "Date": "2026-12-01",
+          "RVOL": 1.08,
+          "Volume": 1623570
         },
         {
-          "Date": "2026-10-19",
-          "RVOL": 1.04,
-          "Volume": 8894570
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 2.74,
-          "Volume": 22066344
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 0.82,
-          "Volume": 7051322
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.61,
-          "Volume": 13659037
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.82,
-          "Volume": 7246832
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 2.2,
-          "Volume": 19295057
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 0.93,
-          "Volume": 8763446
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 1.45,
-          "Volume": 13943198
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 1.55,
-          "Volume": 15095474
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.81,
-          "Volume": 8150757
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 0.72,
-          "Volume": 7167029
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 1.56,
-          "Volume": 15707654
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 5.25,
-          "Volume": 55680793
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.74,
-          "Volume": 22865301
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 1.25,
-          "Volume": 17190932
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.46,
-          "Volume": 21013755
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.66,
-          "Volume": 10040304
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.45,
-          "Volume": 7065622
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.66,
-          "Volume": 10038889
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.58,
-          "Volume": 8972139
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.7,
-          "Volume": 10532364
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.56,
-          "Volume": 8490749
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.54,
-          "Volume": 7800188
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.48,
-          "Volume": 6972122
-        },
-        {
-          "Date": "2026-11-25",
-          "RVOL": 0.92,
-          "Volume": 12960896
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.3,
-          "Volume": 4373737
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.31,
-          "Volume": 4173478
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 2.27,
-          "Volume": 30510026
-        }
-      ],
-      "Current_RVOL": 2.27
-    },
-    "LT": {
-      "cup": {
-        "Left_Rim_Date": "2026-08-25",
-        "Left_Rim_Price": 4125.2998046875,
-        "Bottom_Date": "2026-10-13",
-        "Bottom_Price": 3592.89990234375,
-        "Right_Rim_Date": "2026-11-11",
-        "Right_Rim_Price": 4259.0,
-        "Cup_Duration_Days": 78,
-        "Cup_Depth_Pct": 12.905726312031774,
-        "Rim_Difference_Pct": 3.240981301785121,
-        "Right_Rim_Ratio": 1.0324098130178512,
-        "Cup_Midpoint": 3859.099853515625
-      },
-      "handle": {
-        "Handle_Start_Date": "2026-11-11",
-        "Handle_Low_Date": "2026-11-23",
-        "Handle_Low": 4099.89990234375,
-        "Handle_Depth_Pct": 3.7356209827717777,
-        "Sessions_After_Rim": 12,
-        "Handle_Stage": "HANDLE DEVELOPING",
-        "Breakout_Level": 4301.59
-      },
-      "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 1.45,
-          "Volume": 2452067
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 1.1,
-          "Volume": 1875108
-        },
-        {
-          "Date": "2026-10-19",
-          "RVOL": 1.34,
-          "Volume": 2331147
-        },
-        {
-          "Date": "2026-10-21",
-          "RVOL": 1.07,
-          "Volume": 1902623
-        },
-        {
-          "Date": "2026-10-22",
-          "RVOL": 1.46,
-          "Volume": 2668020
-        },
-        {
-          "Date": "2026-10-23",
-          "RVOL": 1.07,
-          "Volume": 2021973
-        },
-        {
-          "Date": "2026-10-26",
-          "RVOL": 0.59,
-          "Volume": 1144515
-        },
-        {
-          "Date": "2026-10-27",
-          "RVOL": 0.77,
-          "Volume": 1471485
-        },
-        {
-          "Date": "2026-10-28",
-          "RVOL": 3.2,
-          "Volume": 6174490
-        },
-        {
-          "Date": "2026-10-29",
-          "RVOL": 0.81,
-          "Volume": 1754505
-        },
-        {
-          "Date": "2026-10-30",
-          "RVOL": 0.83,
-          "Volume": 1765873
-        },
-        {
-          "Date": "2026-11-02",
-          "RVOL": 0.98,
-          "Volume": 2056829
-        },
-        {
-          "Date": "2026-11-03",
-          "RVOL": 1.03,
-          "Volume": 2153031
-        },
-        {
-          "Date": "2026-11-04",
-          "RVOL": 1.2,
-          "Volume": 2494060
-        },
-        {
-          "Date": "2026-11-05",
-          "RVOL": 1.82,
-          "Volume": 3838083
-        },
-        {
-          "Date": "2026-11-06",
-          "RVOL": 1.53,
-          "Volume": 3396323
-        },
-        {
-          "Date": "2026-11-09",
-          "RVOL": 1.41,
-          "Volume": 3251721
-        },
-        {
-          "Date": "2026-11-11",
-          "RVOL": 1.18,
-          "Volume": 2833382
-        },
-        {
-          "Date": "2026-11-12",
-          "RVOL": 0.99,
-          "Volume": 2448016
-        },
-        {
-          "Date": "2026-11-13",
-          "RVOL": 0.64,
-          "Volume": 1585695
-        },
-        {
-          "Date": "2026-11-16",
-          "RVOL": 0.46,
-          "Volume": 1137331
-        },
-        {
-          "Date": "2026-11-17",
-          "RVOL": 0.8,
-          "Volume": 1940120
-        },
-        {
-          "Date": "2026-11-18",
-          "RVOL": 0.47,
-          "Volume": 1148593
-        },
-        {
-          "Date": "2026-11-19",
-          "RVOL": 0.88,
-          "Volume": 2071601
-        },
-        {
-          "Date": "2026-11-20",
-          "RVOL": 0.91,
-          "Volume": 2154352
-        },
-        {
-          "Date": "2026-11-23",
-          "RVOL": 0.54,
-          "Volume": 1259578
-        },
-        {
-          "Date": "2026-11-25",
+          "Date": "2026-12-02",
           "RVOL": 0.57,
-          "Volume": 1313101
-        },
-        {
-          "Date": "2026-11-26",
-          "RVOL": 0.52,
-          "Volume": 1202942
-        },
-        {
-          "Date": "2026-11-27",
-          "RVOL": 0.43,
-          "Volume": 998067
-        },
-        {
-          "Date": "2026-11-30",
-          "RVOL": 0.94,
-          "Volume": 1927707
+          "Volume": 874752
         }
       ],
-      "Current_RVOL": 0.94
+      "Current_RVOL": 0.57
     },
     "ZYDUSLIFE": {
       "cup": {
@@ -3061,21 +2165,11 @@
         "Handle_Low_Date": "2026-11-27",
         "Handle_Low": 1152.0999755859375,
         "Handle_Depth_Pct": 9.039949645272301,
-        "Sessions_After_Rim": 16,
+        "Sessions_After_Rim": 18,
         "Handle_Stage": "PATTERN INVALIDATED",
         "Breakout_Level": 1279.2659753417968
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.68,
-          "Volume": 1127613
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.95,
-          "Volume": 1598906
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 0.15,
@@ -3214,10 +2308,728 @@
         {
           "Date": "2026-11-30",
           "RVOL": 1.47,
-          "Volume": 2519835
+          "Volume": 2521029
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.5,
+          "Volume": 890775
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.25,
+          "Volume": 407676
         }
       ],
-      "Current_RVOL": 1.47
+      "Current_RVOL": 0.25
+    },
+    "BPCL": {
+      "cup": {
+        "Left_Rim_Date": "2026-09-22",
+        "Left_Rim_Price": 318.20001220703125,
+        "Bottom_Date": "2026-10-22",
+        "Bottom_Price": 275.3999938964844,
+        "Right_Rim_Date": "2026-11-11",
+        "Right_Rim_Price": 322.8999938964844,
+        "Cup_Duration_Days": 50,
+        "Cup_Depth_Pct": 13.450665200697664,
+        "Rim_Difference_Pct": 1.4770526427243393,
+        "Right_Rim_Ratio": 1.0147705264272433,
+        "Cup_Midpoint": 296.8000030517578
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-11",
+        "Handle_Low_Date": "2026-12-02",
+        "Handle_Low": 290.5,
+        "Handle_Depth_Pct": 10.034064573835575,
+        "Sessions_After_Rim": 14,
+        "Handle_Stage": "PATTERN INVALIDATED",
+        "Breakout_Level": 326.1289938354492
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.5,
+          "Volume": 2432283
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.94,
+          "Volume": 4280186
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 3.9,
+          "Volume": 17973140
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.65,
+          "Volume": 3198575
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 1.51,
+          "Volume": 7563944
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 1.11,
+          "Volume": 5803184
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.56,
+          "Volume": 3036196
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.51,
+          "Volume": 2785508
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.52,
+          "Volume": 2802435
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.73,
+          "Volume": 3810343
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.83,
+          "Volume": 4232396
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 0.7,
+          "Volume": 3457657
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 3.54,
+          "Volume": 16963744
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 1.14,
+          "Volume": 6067714
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 1.24,
+          "Volume": 6532653
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 2.23,
+          "Volume": 12222803
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 1.26,
+          "Volume": 7395191
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.72,
+          "Volume": 4413031
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.5,
+          "Volume": 3080210
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.62,
+          "Volume": 3762847
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.91,
+          "Volume": 5555902
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.51,
+          "Volume": 3206385
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.65,
+          "Volume": 4037556
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.7,
+          "Volume": 3836171
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 0.66,
+          "Volume": 3672353
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 0.62,
+          "Volume": 3290719
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.72,
+          "Volume": 3734373
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 2.54,
+          "Volume": 13317292
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.86,
+          "Volume": 4983272
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 1.17,
+          "Volume": 6884887
+        }
+      ],
+      "Current_RVOL": 1.17
+    },
+    "HAL": {
+      "cup": {
+        "Left_Rim_Date": "2026-08-17",
+        "Left_Rim_Price": 5149.89990234375,
+        "Bottom_Date": "2026-09-29",
+        "Bottom_Price": 4549.2998046875,
+        "Right_Rim_Date": "2026-11-05",
+        "Right_Rim_Price": 5119.0,
+        "Cup_Duration_Days": 80,
+        "Cup_Depth_Pct": 11.662364493393616,
+        "Rim_Difference_Pct": 0.6000097658148127,
+        "Right_Rim_Ratio": 0.9939999023418519,
+        "Cup_Midpoint": 4849.599853515625
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-05",
+        "Handle_Low_Date": "2026-11-18",
+        "Handle_Low": 4644.10009765625,
+        "Handle_Depth_Pct": 9.277200670907405,
+        "Sessions_After_Rim": 17,
+        "Handle_Stage": "PATTERN INVALIDATED",
+        "Breakout_Level": 5170.19
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.84,
+          "Volume": 583323
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 1.03,
+          "Volume": 694718
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 1.35,
+          "Volume": 907135
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 1.51,
+          "Volume": 1043219
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.8,
+          "Volume": 578319
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 1.43,
+          "Volume": 1046088
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.58,
+          "Volume": 443033
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.68,
+          "Volume": 509555
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.98,
+          "Volume": 699027
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.85,
+          "Volume": 584497
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 1.14,
+          "Volume": 774647
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 1.78,
+          "Volume": 1242735
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 1.28,
+          "Volume": 913480
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 1.6,
+          "Volume": 1168786
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 1.09,
+          "Volume": 831506
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 1.08,
+          "Volume": 843514
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 3.26,
+          "Volume": 2596682
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 1.0,
+          "Volume": 900759
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.49,
+          "Volume": 446223
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.51,
+          "Volume": 449126
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.6,
+          "Volume": 517433
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.67,
+          "Volume": 576125
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.58,
+          "Volume": 492812
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.53,
+          "Volume": 440368
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 1.22,
+          "Volume": 980966
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 0.83,
+          "Volume": 680832
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 3.0,
+          "Volume": 2412050
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 3.41,
+          "Volume": 3083784
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 2.33,
+          "Volume": 2406990
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 1.31,
+          "Volume": 1459722
+        }
+      ],
+      "Current_RVOL": 1.31
+    },
+    "NYKAA": {
+      "cup": {
+        "Left_Rim_Date": "2026-08-31",
+        "Left_Rim_Price": 349.54998779296875,
+        "Bottom_Date": "2026-10-23",
+        "Bottom_Price": 311.3999938964844,
+        "Right_Rim_Date": "2026-11-16",
+        "Right_Rim_Price": 368.29998779296875,
+        "Cup_Duration_Days": 77,
+        "Cup_Depth_Pct": 10.914030962312557,
+        "Rim_Difference_Pct": 5.36403966665427,
+        "Right_Rim_Ratio": 1.0536403966665426,
+        "Cup_Midpoint": 330.47499084472656
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-16",
+        "Handle_Low_Date": "2026-11-30",
+        "Handle_Low": 349.29998779296875,
+        "Handle_Depth_Pct": 5.158838074868579,
+        "Sessions_After_Rim": 11,
+        "Handle_Stage": "NEAR BREAKOUT",
+        "Breakout_Level": 371.98298767089847
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.82,
+          "Volume": 3892230
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.62,
+          "Volume": 2915083
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 1.49,
+          "Volume": 6944277
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.86,
+          "Volume": 4250450
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.39,
+          "Volume": 1970824
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 1.05,
+          "Volume": 5190941
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 1.0,
+          "Volume": 5020992
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 1.48,
+          "Volume": 7530971
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.57,
+          "Volume": 3009445
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 1.12,
+          "Volume": 5795911
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 0.89,
+          "Volume": 4548857
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 1.46,
+          "Volume": 6361405
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 6.11,
+          "Volume": 27418827
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 0.78,
+          "Volume": 4305198
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 0.93,
+          "Volume": 5148257
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 1.09,
+          "Volume": 6062571
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 0.83,
+          "Volume": 4775719
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 0.85,
+          "Volume": 4763655
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 0.58,
+          "Volume": 3323386
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.45,
+          "Volume": 2590173
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.41,
+          "Volume": 2359290
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 0.57,
+          "Volume": 3235963
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 0.7,
+          "Volume": 4011388
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.72,
+          "Volume": 4031228
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 1.04,
+          "Volume": 5792699
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 0.4,
+          "Volume": 2320899
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.69,
+          "Volume": 3861876
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 3.47,
+          "Volume": 19322790
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.84,
+          "Volume": 5177337
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.41,
+          "Volume": 2563039
+        }
+      ],
+      "Current_RVOL": 0.41
+    },
+    "HDFCLIFE": {
+      "cup": {
+        "Left_Rim_Date": "2026-10-13",
+        "Left_Rim_Price": 565.8499755859375,
+        "Bottom_Date": "2026-10-28",
+        "Bottom_Price": 508.04998779296875,
+        "Right_Rim_Date": "2026-11-16",
+        "Right_Rim_Price": 609.75,
+        "Cup_Duration_Days": 34,
+        "Cup_Depth_Pct": 10.214719499301362,
+        "Rim_Difference_Pct": 7.758244465523576,
+        "Right_Rim_Ratio": 1.0775824446552358,
+        "Cup_Midpoint": 536.9499816894531
+      },
+      "handle": {
+        "Handle_Start_Date": "2026-11-16",
+        "Handle_Low_Date": "2026-11-20",
+        "Handle_Low": 567.6500244140625,
+        "Handle_Depth_Pct": 6.904465040744158,
+        "Sessions_After_Rim": 11,
+        "Handle_Stage": "HANDLE DEVELOPING",
+        "Breakout_Level": 615.8475
+      },
+      "rvol": [
+        {
+          "Date": "2026-10-19",
+          "RVOL": 0.36,
+          "Volume": 1519939
+        },
+        {
+          "Date": "2026-10-21",
+          "RVOL": 0.33,
+          "Volume": 1361799
+        },
+        {
+          "Date": "2026-10-22",
+          "RVOL": 0.24,
+          "Volume": 958906
+        },
+        {
+          "Date": "2026-10-23",
+          "RVOL": 0.36,
+          "Volume": 1434131
+        },
+        {
+          "Date": "2026-10-26",
+          "RVOL": 0.29,
+          "Volume": 1137971
+        },
+        {
+          "Date": "2026-10-27",
+          "RVOL": 0.95,
+          "Volume": 2946941
+        },
+        {
+          "Date": "2026-10-28",
+          "RVOL": 0.83,
+          "Volume": 2493960
+        },
+        {
+          "Date": "2026-10-29",
+          "RVOL": 0.59,
+          "Volume": 1777326
+        },
+        {
+          "Date": "2026-10-30",
+          "RVOL": 0.92,
+          "Volume": 2521581
+        },
+        {
+          "Date": "2026-11-02",
+          "RVOL": 0.34,
+          "Volume": 891127
+        },
+        {
+          "Date": "2026-11-03",
+          "RVOL": 1.12,
+          "Volume": 2737615
+        },
+        {
+          "Date": "2026-11-04",
+          "RVOL": 1.04,
+          "Volume": 2515184
+        },
+        {
+          "Date": "2026-11-05",
+          "RVOL": 1.5,
+          "Volume": 3192931
+        },
+        {
+          "Date": "2026-11-06",
+          "RVOL": 2.73,
+          "Volume": 5902888
+        },
+        {
+          "Date": "2026-11-09",
+          "RVOL": 1.07,
+          "Volume": 2498411
+        },
+        {
+          "Date": "2026-11-11",
+          "RVOL": 0.91,
+          "Volume": 2110578
+        },
+        {
+          "Date": "2026-11-12",
+          "RVOL": 2.82,
+          "Volume": 6593698
+        },
+        {
+          "Date": "2026-11-13",
+          "RVOL": 1.16,
+          "Volume": 2996551
+        },
+        {
+          "Date": "2026-11-16",
+          "RVOL": 1.5,
+          "Volume": 3944833
+        },
+        {
+          "Date": "2026-11-17",
+          "RVOL": 0.69,
+          "Volume": 1897776
+        },
+        {
+          "Date": "2026-11-18",
+          "RVOL": 0.82,
+          "Volume": 2120563
+        },
+        {
+          "Date": "2026-11-19",
+          "RVOL": 1.35,
+          "Volume": 3521098
+        },
+        {
+          "Date": "2026-11-20",
+          "RVOL": 1.66,
+          "Volume": 4510623
+        },
+        {
+          "Date": "2026-11-23",
+          "RVOL": 0.77,
+          "Volume": 2219518
+        },
+        {
+          "Date": "2026-11-25",
+          "RVOL": 2.86,
+          "Volume": 8379402
+        },
+        {
+          "Date": "2026-11-26",
+          "RVOL": 1.57,
+          "Volume": 5150210
+        },
+        {
+          "Date": "2026-11-27",
+          "RVOL": 0.58,
+          "Volume": 1973291
+        },
+        {
+          "Date": "2026-11-30",
+          "RVOL": 1.21,
+          "Volume": 4072364
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 0.74,
+          "Volume": 2576581
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 0.41,
+          "Volume": 1435176
+        }
+      ],
+      "Current_RVOL": 0.41
     },
     "TVSMOTOR": {
       "cup": {
@@ -3235,24 +3047,14 @@
       },
       "handle": {
         "Handle_Start_Date": "2026-11-11",
-        "Handle_Low_Date": "2026-11-18",
-        "Handle_Low": 4360.0,
-        "Handle_Depth_Pct": 5.9554386626775075,
-        "Sessions_After_Rim": 12,
+        "Handle_Low_Date": "2026-12-01",
+        "Handle_Low": 4302.0,
+        "Handle_Depth_Pct": 7.20649016670611,
+        "Sessions_After_Rim": 14,
         "Handle_Stage": "HANDLE DEVELOPING",
         "Breakout_Level": 4682.4610986328125
       },
       "rvol": [
-        {
-          "Date": "2026-10-15",
-          "RVOL": 0.78,
-          "Volume": 586537
-        },
-        {
-          "Date": "2026-10-16",
-          "RVOL": 0.62,
-          "Volume": 471482
-        },
         {
           "Date": "2026-10-19",
           "RVOL": 0.65,
@@ -3390,24 +3192,34 @@
         },
         {
           "Date": "2026-11-30",
-          "RVOL": 1.7,
-          "Volume": 1465854
+          "RVOL": 1.72,
+          "Volume": 1477606
+        },
+        {
+          "Date": "2026-12-01",
+          "RVOL": 1.86,
+          "Volume": 1555972
+        },
+        {
+          "Date": "2026-12-02",
+          "RVOL": 1.07,
+          "Volume": 934182
         }
       ],
-      "Current_RVOL": 1.7
+      "Current_RVOL": 1.07
     }
   },
   "history_summary": {
-    "ACTIVE": 18,
-    "BREAKOUT": 1,
+    "ACTIVE": 17,
+    "BREAKOUT": 4,
     "EXPIRED": 9
   },
   "errors": [],
   "stocks": [
     {
       "Symbol": "360ONE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1213.9,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-16",
       "Cup_Depth_Pct": 17.57,
@@ -3418,8 +3230,8 @@
     },
     {
       "Symbol": "ABB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 7407.5,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-05-29",
       "Cup_Depth_Pct": 21.11,
@@ -3430,20 +3242,20 @@
     },
     {
       "Symbol": "APLAPOLLO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
-      "Cup_Candidates": 2,
-      "Latest_Right_Rim": "2026-04-21",
-      "Cup_Depth_Pct": 20.31,
-      "Cup_Duration_Days": 68.0,
-      "Rim_Difference_Pct": 5.58,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1620.5,
+      "Cup_Candidates": 3,
+      "Latest_Right_Rim": "2026-11-16",
+      "Cup_Depth_Pct": 12.58,
+      "Cup_Duration_Days": 73.0,
+      "Rim_Difference_Pct": 1.37,
       "Current_Stage": "NO CURRENT VALID PATTERN",
       "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "AUBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 968.7,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-25",
       "Cup_Depth_Pct": 11.96,
@@ -3454,8 +3266,8 @@
     },
     {
       "Symbol": "ADANIENSOL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1361.1,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-02-25",
       "Cup_Depth_Pct": 24.78,
@@ -3466,8 +3278,8 @@
     },
     {
       "Symbol": "ADANIENT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2612.4,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-02-09",
       "Cup_Depth_Pct": 19.79,
@@ -3478,20 +3290,20 @@
     },
     {
       "Symbol": "ADANIGREEN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1221.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 15.01,
       "Cup_Duration_Days": 35.0,
       "Rim_Difference_Pct": 7.35,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "NO CURRENT VALID PATTERN",
+      "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "ADANIPORTS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1905.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-09-18",
       "Cup_Depth_Pct": 15.76,
@@ -3502,8 +3314,8 @@
     },
     {
       "Symbol": "ADANIPOWER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 198.07,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-02-05",
       "Cup_Depth_Pct": 16.36,
@@ -3514,8 +3326,8 @@
     },
     {
       "Symbol": "ATGL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 547.75,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-09-18",
       "Cup_Depth_Pct": 16.21,
@@ -3526,8 +3338,8 @@
     },
     {
       "Symbol": "ABCAPITAL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 413.45,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-07-06",
       "Cup_Depth_Pct": 10.95,
@@ -3538,8 +3350,8 @@
     },
     {
       "Symbol": "AMBUJACEM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 377.9,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-07-21",
       "Cup_Depth_Pct": 12.38,
@@ -3550,8 +3362,8 @@
     },
     {
       "Symbol": "APARINDS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 15145.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-09-22",
       "Cup_Depth_Pct": 13.27,
@@ -3562,8 +3374,8 @@
     },
     {
       "Symbol": "APOLLOHOSP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 9052.5,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-02-27",
       "Cup_Depth_Pct": 10.57,
@@ -3574,8 +3386,8 @@
     },
     {
       "Symbol": "ASHOKLEY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 151.55,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 23.37,
@@ -3586,20 +3398,20 @@
     },
     {
       "Symbol": "ASIANPAINT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
-      "Cup_Candidates": 2,
-      "Latest_Right_Rim": "2025-07-09",
-      "Cup_Depth_Pct": 12.69,
-      "Cup_Duration_Days": 76.0,
-      "Rim_Difference_Pct": 1.77,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2569.7,
+      "Cup_Candidates": 3,
+      "Latest_Right_Rim": "2026-11-17",
+      "Cup_Depth_Pct": 22.59,
+      "Cup_Duration_Days": 111.0,
+      "Rim_Difference_Pct": 6.93,
       "Current_Stage": "NO CURRENT VALID PATTERN",
       "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "ASTRAL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1252.9,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-10-15",
       "Cup_Depth_Pct": 17.74,
@@ -3610,20 +3422,20 @@
     },
     {
       "Symbol": "AUROPHARMA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1830.1,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 11.05,
       "Cup_Duration_Days": 48.0,
       "Rim_Difference_Pct": 6.89,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "NEAR BREAKOUT",
+      "Message": "Price is within the near-breakout zone."
     },
     {
       "Symbol": "DMART",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3553.6,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-10-01",
       "Cup_Depth_Pct": 10.95,
@@ -3634,8 +3446,8 @@
     },
     {
       "Symbol": "AXISBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1410.6,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-31",
       "Cup_Depth_Pct": 13.68,
@@ -3646,8 +3458,8 @@
     },
     {
       "Symbol": "BSE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3969.3,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-03-18",
       "Cup_Depth_Pct": 21.38,
@@ -3658,8 +3470,8 @@
     },
     {
       "Symbol": "BAJAJ-AUTO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 10247.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-04-15",
       "Cup_Depth_Pct": 15.34,
@@ -3670,8 +3482,8 @@
     },
     {
       "Symbol": "BAJFINANCE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1083.3,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-05-07",
       "Cup_Depth_Pct": 24.67,
@@ -3682,8 +3494,8 @@
     },
     {
       "Symbol": "BAJAJFINSV",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1811.8,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-02-25",
       "Cup_Depth_Pct": 11.4,
@@ -3694,8 +3506,8 @@
     },
     {
       "Symbol": "BAJAJHLDNG",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 12150.0,
       "Cup_Candidates": 8,
       "Latest_Right_Rim": "2026-10-22",
       "Cup_Depth_Pct": 10.55,
@@ -3706,8 +3518,8 @@
     },
     {
       "Symbol": "BANKBARODA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 277.35,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-06-23",
       "Cup_Depth_Pct": 10.81,
@@ -3718,8 +3530,8 @@
     },
     {
       "Symbol": "BANKINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 164.13,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-21",
       "Cup_Depth_Pct": 14.31,
@@ -3730,8 +3542,8 @@
     },
     {
       "Symbol": "MAHABANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 99.43,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-07",
       "Cup_Depth_Pct": 18.31,
@@ -3742,8 +3554,8 @@
     },
     {
       "Symbol": "BDL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1129.7,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-08-17",
       "Cup_Depth_Pct": 15.24,
@@ -3754,8 +3566,8 @@
     },
     {
       "Symbol": "BEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 417.05,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-08-18",
       "Cup_Depth_Pct": 12.14,
@@ -3766,8 +3578,8 @@
     },
     {
       "Symbol": "BHARATFORG",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1790.7,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-06-29",
       "Cup_Depth_Pct": 10.59,
@@ -3778,8 +3590,8 @@
     },
     {
       "Symbol": "BHEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 444.4,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 18.6,
@@ -3790,20 +3602,20 @@
     },
     {
       "Symbol": "BPCL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 290.65,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 13.45,
       "Cup_Duration_Days": 50.0,
       "Rim_Difference_Pct": 1.48,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "NO CURRENT VALID PATTERN",
+      "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "BHARTIARTL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2052.8,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-18",
       "Cup_Depth_Pct": 10.79,
@@ -3814,8 +3626,8 @@
     },
     {
       "Symbol": "GROWW",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 225.79,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-10-16",
       "Cup_Depth_Pct": 12.61,
@@ -3826,8 +3638,8 @@
     },
     {
       "Symbol": "BIOCON",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 366.1,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-05-26",
       "Cup_Depth_Pct": 16.16,
@@ -3838,8 +3650,8 @@
     },
     {
       "Symbol": "BLUESTARCO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1737.5,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-29",
       "Cup_Depth_Pct": 18.77,
@@ -3850,20 +3662,20 @@
     },
     {
       "Symbol": "BOSCHLTD",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 53905.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 14.65,
       "Cup_Duration_Days": 66.0,
       "Rim_Difference_Pct": 4.95,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "BREAKOUT",
+      "Message": "Recent breakout above Cup rim."
     },
     {
       "Symbol": "BRITANNIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4864.2,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-13",
       "Cup_Depth_Pct": 15.01,
@@ -3874,8 +3686,8 @@
     },
     {
       "Symbol": "CGPOWER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 818.8,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 21.19,
@@ -3886,8 +3698,8 @@
     },
     {
       "Symbol": "CANBK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 130.37,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-10-14",
       "Cup_Depth_Pct": 12.47,
@@ -3898,8 +3710,8 @@
     },
     {
       "Symbol": "CHOLAFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1775.9,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-08-06",
       "Cup_Depth_Pct": 11.45,
@@ -3910,8 +3722,8 @@
     },
     {
       "Symbol": "CIPLA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1436.5,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-05-15",
       "Cup_Depth_Pct": 14.59,
@@ -3922,8 +3734,8 @@
     },
     {
       "Symbol": "COALINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 391.3,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-09-10",
       "Cup_Depth_Pct": 18.3,
@@ -3934,8 +3746,8 @@
     },
     {
       "Symbol": "COCHINSHIP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1133.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-08-27",
       "Cup_Depth_Pct": 12.53,
@@ -3946,8 +3758,8 @@
     },
     {
       "Symbol": "COFORGE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2057.5,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2025-10-27",
       "Cup_Depth_Pct": 16.67,
@@ -3958,8 +3770,8 @@
     },
     {
       "Symbol": "COLPAL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1761.7,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-05-19",
       "Cup_Depth_Pct": 22.58,
@@ -3970,8 +3782,8 @@
     },
     {
       "Symbol": "CONCOR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 414.5,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-08-14",
       "Cup_Depth_Pct": 18.54,
@@ -3982,8 +3794,8 @@
     },
     {
       "Symbol": "CUMMINSIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4316.4,
       "Cup_Candidates": 1,
       "Latest_Right_Rim": "2026-02-27",
       "Cup_Depth_Pct": 15.86,
@@ -3994,8 +3806,8 @@
     },
     {
       "Symbol": "DLF",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 789.9,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-05-07",
       "Cup_Depth_Pct": 27.67,
@@ -4006,8 +3818,8 @@
     },
     {
       "Symbol": "DABUR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 411.75,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 10.41,
@@ -4018,8 +3830,8 @@
     },
     {
       "Symbol": "DIVISLAB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 12372.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-05-15",
       "Cup_Depth_Pct": 16.86,
@@ -4030,8 +3842,8 @@
     },
     {
       "Symbol": "DIXON",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 13166.0,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-28",
       "Cup_Depth_Pct": 14.33,
@@ -4042,8 +3854,8 @@
     },
     {
       "Symbol": "DRREDDY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1362.3,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-04-29",
       "Cup_Depth_Pct": 12.7,
@@ -4054,8 +3866,8 @@
     },
     {
       "Symbol": "EICHERMOT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 8065.5,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-17",
       "Cup_Depth_Pct": 10.47,
@@ -4066,8 +3878,8 @@
     },
     {
       "Symbol": "ETERNAL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 372.85,
       "Cup_Candidates": 1,
       "Latest_Right_Rim": "2025-05-16",
       "Cup_Depth_Pct": 18.4,
@@ -4078,8 +3890,8 @@
     },
     {
       "Symbol": "EXIDEIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 382.9,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-06-04",
       "Cup_Depth_Pct": 12.21,
@@ -4090,20 +3902,20 @@
     },
     {
       "Symbol": "NYKAA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
-      "Cup_Candidates": 4,
-      "Latest_Right_Rim": "2026-05-07",
-      "Cup_Depth_Pct": 18.75,
-      "Cup_Duration_Days": 85.0,
-      "Rim_Difference_Pct": 2.22,
-      "Current_Stage": "NO CURRENT VALID PATTERN",
-      "Message": "No fresh, valid Cup & Handle setup is currently available."
+      "Current_Date": "2026-12-02",
+      "Current_Close": 360.3,
+      "Cup_Candidates": 5,
+      "Latest_Right_Rim": "2026-11-16",
+      "Cup_Depth_Pct": 10.91,
+      "Cup_Duration_Days": 77.0,
+      "Rim_Difference_Pct": 5.36,
+      "Current_Stage": "NEAR BREAKOUT",
+      "Message": "Price is within the near-breakout zone."
     },
     {
       "Symbol": "FEDERALBNK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 359.35,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-19",
       "Cup_Depth_Pct": 15.59,
@@ -4114,8 +3926,8 @@
     },
     {
       "Symbol": "FORTIS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 805.2,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-08-28",
       "Cup_Depth_Pct": 11.79,
@@ -4126,8 +3938,8 @@
     },
     {
       "Symbol": "GAIL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 188.18,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-05-08",
       "Cup_Depth_Pct": 21.64,
@@ -4138,8 +3950,8 @@
     },
     {
       "Symbol": "GVT&D",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4332.8,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 26.77,
@@ -4150,8 +3962,8 @@
     },
     {
       "Symbol": "GMRAIRPORT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 99.1,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-05-08",
       "Cup_Depth_Pct": 18.36,
@@ -4162,8 +3974,8 @@
     },
     {
       "Symbol": "GLENMARK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2903.8,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-07-14",
       "Cup_Depth_Pct": 15.08,
@@ -4174,8 +3986,8 @@
     },
     {
       "Symbol": "GODFRYPHLP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1791.0,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-08-04",
       "Cup_Depth_Pct": 13.86,
@@ -4186,8 +3998,8 @@
     },
     {
       "Symbol": "GODREJCP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 924.65,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-07-06",
       "Cup_Depth_Pct": 15.03,
@@ -4198,8 +4010,8 @@
     },
     {
       "Symbol": "GODREJPROP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1884.2,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-05-04",
       "Cup_Depth_Pct": 24.3,
@@ -4210,8 +4022,8 @@
     },
     {
       "Symbol": "GRASIM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3115.8,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 17.09,
@@ -4222,8 +4034,8 @@
     },
     {
       "Symbol": "HCLTECH",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1392.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-06",
       "Cup_Depth_Pct": 15.0,
@@ -4234,8 +4046,8 @@
     },
     {
       "Symbol": "HDFCAMC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2597.6,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-16",
       "Cup_Depth_Pct": 17.59,
@@ -4246,8 +4058,8 @@
     },
     {
       "Symbol": "HDFCBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 855.85,
       "Cup_Candidates": 1,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 10.7,
@@ -4258,20 +4070,20 @@
     },
     {
       "Symbol": "HDFCLIFE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
-      "Cup_Candidates": 4,
-      "Latest_Right_Rim": "2026-08-26",
-      "Cup_Depth_Pct": 12.31,
-      "Cup_Duration_Days": 64.0,
-      "Rim_Difference_Pct": 6.86,
-      "Current_Stage": "NO CURRENT VALID PATTERN",
-      "Message": "No fresh, valid Cup & Handle setup is currently available."
+      "Current_Date": "2026-12-02",
+      "Current_Close": 585.25,
+      "Cup_Candidates": 5,
+      "Latest_Right_Rim": "2026-11-16",
+      "Cup_Depth_Pct": 10.21,
+      "Cup_Duration_Days": 34.0,
+      "Rim_Difference_Pct": 7.76,
+      "Current_Stage": "HANDLE DEVELOPING",
+      "Message": "Post-rim pullback is within acceptable handle parameters."
     },
     {
       "Symbol": "HAVELLS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1117.4,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-04-22",
       "Cup_Depth_Pct": 20.79,
@@ -4282,8 +4094,8 @@
     },
     {
       "Symbol": "HEROMOTOCO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 5351.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-09-23",
       "Cup_Depth_Pct": 12.99,
@@ -4294,8 +4106,8 @@
     },
     {
       "Symbol": "HINDALCO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 920.65,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-03-05",
       "Cup_Depth_Pct": 14.45,
@@ -4306,8 +4118,8 @@
     },
     {
       "Symbol": "HAL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 5453.5,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 11.66,
@@ -4318,8 +4130,8 @@
     },
     {
       "Symbol": "HINDCOPPER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 404.95,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-08-24",
       "Cup_Depth_Pct": 24.12,
@@ -4330,8 +4142,8 @@
     },
     {
       "Symbol": "HINDPETRO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 370.5,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-06-25",
       "Cup_Depth_Pct": 12.47,
@@ -4342,8 +4154,8 @@
     },
     {
       "Symbol": "HINDUNILVR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2144.5,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-06-17",
       "Cup_Depth_Pct": 14.22,
@@ -4354,8 +4166,8 @@
     },
     {
       "Symbol": "HINDZINC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 543.4,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 22.39,
@@ -4366,20 +4178,20 @@
     },
     {
       "Symbol": "POWERINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 32390.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 22.26,
       "Cup_Duration_Days": 56.0,
       "Rim_Difference_Pct": 1.38,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "BREAKOUT",
+      "Message": "Recent breakout above Cup rim."
     },
     {
       "Symbol": "HYUNDAI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1951.4,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-02-20",
       "Cup_Depth_Pct": 14.37,
@@ -4390,8 +4202,8 @@
     },
     {
       "Symbol": "ICICIBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1649.7,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-07-20",
       "Cup_Depth_Pct": 12.88,
@@ -4402,8 +4214,8 @@
     },
     {
       "Symbol": "ICICIGI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1683.6,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-10-15",
       "Cup_Depth_Pct": 19.64,
@@ -4414,8 +4226,8 @@
     },
     {
       "Symbol": "ICICIAMC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2919.6,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 20.26,
@@ -4426,8 +4238,8 @@
     },
     {
       "Symbol": "IDFCFIRSTB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 87.27,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2025-09-10",
       "Cup_Depth_Pct": 14.21,
@@ -4438,8 +4250,8 @@
     },
     {
       "Symbol": "ITC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 302.95,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-23",
       "Cup_Depth_Pct": 12.66,
@@ -4450,8 +4262,8 @@
     },
     {
       "Symbol": "INDIANB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 924.7,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-21",
       "Cup_Depth_Pct": 13.22,
@@ -4462,8 +4274,8 @@
     },
     {
       "Symbol": "INDHOTEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 912.7,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-05-08",
       "Cup_Depth_Pct": 20.86,
@@ -4474,8 +4286,8 @@
     },
     {
       "Symbol": "IOC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 141.19,
       "Cup_Candidates": 1,
       "Latest_Right_Rim": "2025-10-09",
       "Cup_Depth_Pct": 11.96,
@@ -4486,8 +4298,8 @@
     },
     {
       "Symbol": "IRCTC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 447.85,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-09-18",
       "Cup_Depth_Pct": 15.28,
@@ -4498,8 +4310,8 @@
     },
     {
       "Symbol": "IRFC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 80.29,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 19.59,
@@ -4510,8 +4322,8 @@
     },
     {
       "Symbol": "IREDA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 124.06,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-09-28",
       "Cup_Depth_Pct": 13.32,
@@ -4522,8 +4334,8 @@
     },
     {
       "Symbol": "INDUSTOWER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 378.85,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-08-26",
       "Cup_Depth_Pct": 12.39,
@@ -4534,8 +4346,8 @@
     },
     {
       "Symbol": "INDUSINDBK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 944.45,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-05-08",
       "Cup_Depth_Pct": 22.54,
@@ -4546,8 +4358,8 @@
     },
     {
       "Symbol": "NAUKRI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1175.4,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-16",
       "Cup_Depth_Pct": 15.15,
@@ -4558,8 +4370,8 @@
     },
     {
       "Symbol": "INFY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1156.4,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-06",
       "Cup_Depth_Pct": 17.96,
@@ -4570,8 +4382,8 @@
     },
     {
       "Symbol": "INDIGO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 5449.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-07",
       "Cup_Depth_Pct": 14.64,
@@ -4582,8 +4394,8 @@
     },
     {
       "Symbol": "JSWENERGY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 493.0,
       "Cup_Candidates": 9,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 24.85,
@@ -4594,8 +4406,8 @@
     },
     {
       "Symbol": "JSWSTEEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1318.3,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 14.29,
@@ -4606,8 +4418,8 @@
     },
     {
       "Symbol": "JINDALSTEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1130.1,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 15.72,
@@ -4618,8 +4430,8 @@
     },
     {
       "Symbol": "JIOFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 219.39,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-05-29",
       "Cup_Depth_Pct": 11.59,
@@ -4630,8 +4442,8 @@
     },
     {
       "Symbol": "JUBLFOOD",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 420.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 17.57,
@@ -4642,8 +4454,8 @@
     },
     {
       "Symbol": "KEI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3776.8,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-08-18",
       "Cup_Depth_Pct": 16.86,
@@ -4654,8 +4466,8 @@
     },
     {
       "Symbol": "KALYANKJIL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 705.8,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-04-15",
       "Cup_Depth_Pct": 18.85,
@@ -4666,8 +4478,8 @@
     },
     {
       "Symbol": "KOTAKBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 518.15,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-09-01",
       "Cup_Depth_Pct": 10.97,
@@ -4678,8 +4490,8 @@
     },
     {
       "Symbol": "LTF",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 272.8,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-26",
       "Cup_Depth_Pct": 12.24,
@@ -4690,8 +4502,8 @@
     },
     {
       "Symbol": "LGEINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1733.9,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 12.99,
@@ -4702,8 +4514,8 @@
     },
     {
       "Symbol": "LICHSGFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 604.15,
       "Cup_Candidates": 8,
       "Latest_Right_Rim": "2026-09-04",
       "Cup_Depth_Pct": 14.95,
@@ -4714,8 +4526,8 @@
     },
     {
       "Symbol": "LTM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4218.5,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-10-16",
       "Cup_Depth_Pct": 19.47,
@@ -4726,8 +4538,8 @@
     },
     {
       "Symbol": "LT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4118.7,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 12.91,
@@ -4738,8 +4550,8 @@
     },
     {
       "Symbol": "LAURUSLABS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2564.9,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-02-26",
       "Cup_Depth_Pct": 19.55,
@@ -4750,8 +4562,8 @@
     },
     {
       "Symbol": "LENSKART",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 723.8,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 15.14,
@@ -4762,8 +4574,8 @@
     },
     {
       "Symbol": "LICI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 405.9,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-08-25",
       "Cup_Depth_Pct": 14.28,
@@ -4774,8 +4586,8 @@
     },
     {
       "Symbol": "LODHA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1255.9,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-02-18",
       "Cup_Depth_Pct": 24.13,
@@ -4786,8 +4598,8 @@
     },
     {
       "Symbol": "LUPIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2129.3,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-07-16",
       "Cup_Depth_Pct": 11.36,
@@ -4798,8 +4610,8 @@
     },
     {
       "Symbol": "MRF",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 130745.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 13.35,
@@ -4810,8 +4622,8 @@
     },
     {
       "Symbol": "M&MFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 284.25,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-02-10",
       "Cup_Depth_Pct": 17.18,
@@ -4822,8 +4634,8 @@
     },
     {
       "Symbol": "M&M",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3412.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 14.67,
@@ -4834,20 +4646,20 @@
     },
     {
       "Symbol": "MANKIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2708.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 14.18,
       "Cup_Duration_Days": 41.0,
       "Rim_Difference_Pct": 5.71,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "BREAKOUT",
+      "Message": "Recent breakout above Cup rim."
     },
     {
       "Symbol": "MARICO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 925.55,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-05-11",
       "Cup_Depth_Pct": 11.06,
@@ -4858,8 +4670,8 @@
     },
     {
       "Symbol": "MARUTI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 13562.0,
       "Cup_Candidates": 1,
       "Latest_Right_Rim": "2025-05-16",
       "Cup_Depth_Pct": 17.84,
@@ -4870,8 +4682,8 @@
     },
     {
       "Symbol": "MFSL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1389.2,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-26",
       "Cup_Depth_Pct": 14.36,
@@ -4882,8 +4694,8 @@
     },
     {
       "Symbol": "MAXHEALTH",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1040.8,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-09-21",
       "Cup_Depth_Pct": 16.6,
@@ -4894,8 +4706,8 @@
     },
     {
       "Symbol": "MAZDOCK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1919.7,
       "Cup_Candidates": 10,
       "Latest_Right_Rim": "2026-08-26",
       "Cup_Depth_Pct": 12.59,
@@ -4906,8 +4718,8 @@
     },
     {
       "Symbol": "MEESHO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 259.7,
       "Cup_Candidates": 0,
       "Latest_Right_Rim": NaN,
       "Cup_Depth_Pct": NaN,
@@ -4918,8 +4730,8 @@
     },
     {
       "Symbol": "MOTILALOFS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1219.4,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-09-08",
       "Cup_Depth_Pct": 15.63,
@@ -4930,8 +4742,8 @@
     },
     {
       "Symbol": "MPHASIS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2404.7,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-06",
       "Cup_Depth_Pct": 14.99,
@@ -4942,8 +4754,8 @@
     },
     {
       "Symbol": "MCX",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3911.3,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-03-18",
       "Cup_Depth_Pct": 21.42,
@@ -4954,8 +4766,8 @@
     },
     {
       "Symbol": "MUTHOOTFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2497.4,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 29.0,
@@ -4966,8 +4778,8 @@
     },
     {
       "Symbol": "NHPC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 77.73,
       "Cup_Candidates": 8,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 11.68,
@@ -4978,8 +4790,8 @@
     },
     {
       "Symbol": "NLCINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 231.01,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 21.25,
@@ -4990,8 +4802,8 @@
     },
     {
       "Symbol": "NMDC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 68.15,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2025-07-24",
       "Cup_Depth_Pct": 11.13,
@@ -5002,8 +4814,8 @@
     },
     {
       "Symbol": "NTPC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 325.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 20.91,
@@ -5014,8 +4826,8 @@
     },
     {
       "Symbol": "NATIONALUM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 306.3,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-06-02",
       "Cup_Depth_Pct": 12.7,
@@ -5026,8 +4838,8 @@
     },
     {
       "Symbol": "NESTLEIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1278.0,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2025-09-04",
       "Cup_Depth_Pct": 12.88,
@@ -5038,8 +4850,8 @@
     },
     {
       "Symbol": "OBEROIRLTY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1957.8,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-09-25",
       "Cup_Depth_Pct": 15.34,
@@ -5050,8 +4862,8 @@
     },
     {
       "Symbol": "ONGC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 221.13,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 10.13,
@@ -5062,8 +4874,8 @@
     },
     {
       "Symbol": "OIL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 434.8,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-02",
       "Cup_Depth_Pct": 15.51,
@@ -5074,8 +4886,8 @@
     },
     {
       "Symbol": "PAYTM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1740.5,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 15.99,
@@ -5086,8 +4898,8 @@
     },
     {
       "Symbol": "OFSS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 9687.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-08-31",
       "Cup_Depth_Pct": 17.05,
@@ -5098,8 +4910,8 @@
     },
     {
       "Symbol": "POLICYBZR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1176.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-06-22",
       "Cup_Depth_Pct": 19.9,
@@ -5110,8 +4922,8 @@
     },
     {
       "Symbol": "PIIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1626.9,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-08-03",
       "Cup_Depth_Pct": 13.52,
@@ -5122,8 +4934,8 @@
     },
     {
       "Symbol": "PAGEIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 31430.0,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-10-06",
       "Cup_Depth_Pct": 18.25,
@@ -5134,8 +4946,8 @@
     },
     {
       "Symbol": "PATANJALI",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 397.5,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 18.53,
@@ -5146,8 +4958,8 @@
     },
     {
       "Symbol": "PERSISTENT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 6168.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-14",
       "Cup_Depth_Pct": 12.66,
@@ -5158,8 +4970,8 @@
     },
     {
       "Symbol": "PHOENIXLTD",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2241.9,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-09-03",
       "Cup_Depth_Pct": 13.82,
@@ -5170,8 +4982,8 @@
     },
     {
       "Symbol": "PIDILITIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1583.8,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 17.44,
@@ -5182,8 +4994,8 @@
     },
     {
       "Symbol": "POLYCAB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 7483.5,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-08-31",
       "Cup_Depth_Pct": 13.18,
@@ -5194,8 +5006,8 @@
     },
     {
       "Symbol": "PFC",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 322.85,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-07-29",
       "Cup_Depth_Pct": 10.3,
@@ -5206,8 +5018,8 @@
     },
     {
       "Symbol": "POWERGRID",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 267.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-02",
       "Cup_Depth_Pct": 11.59,
@@ -5218,8 +5030,8 @@
     },
     {
       "Symbol": "PREMIERENE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 825.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-21",
       "Cup_Depth_Pct": 13.81,
@@ -5230,8 +5042,8 @@
     },
     {
       "Symbol": "PRESTIGE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1784.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-14",
       "Cup_Depth_Pct": 14.67,
@@ -5242,8 +5054,8 @@
     },
     {
       "Symbol": "PNB",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 148.96,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-06-10",
       "Cup_Depth_Pct": 14.79,
@@ -5254,8 +5066,8 @@
     },
     {
       "Symbol": "RECLTD",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 295.2,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-07-03",
       "Cup_Depth_Pct": 17.15,
@@ -5266,8 +5078,8 @@
     },
     {
       "Symbol": "RADICO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4590.9,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2025-12-30",
       "Cup_Depth_Pct": 14.75,
@@ -5278,8 +5090,8 @@
     },
     {
       "Symbol": "RVNL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 187.56,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 24.88,
@@ -5290,8 +5102,8 @@
     },
     {
       "Symbol": "RELIANCE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1343.3,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-06-22",
       "Cup_Depth_Pct": 14.95,
@@ -5302,8 +5114,8 @@
     },
     {
       "Symbol": "SBICARD",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 582.4,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-06-25",
       "Cup_Depth_Pct": 19.27,
@@ -5314,8 +5126,8 @@
     },
     {
       "Symbol": "SBILIFE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1835.6,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-09-24",
       "Cup_Depth_Pct": 13.69,
@@ -5326,8 +5138,8 @@
     },
     {
       "Symbol": "SRF",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2587.7,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-05-11",
       "Cup_Depth_Pct": 23.58,
@@ -5338,8 +5150,8 @@
     },
     {
       "Symbol": "MOTHERSON",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 166.37,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 11.4,
@@ -5350,8 +5162,8 @@
     },
     {
       "Symbol": "SHRIRAMFIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 920.45,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-05-29",
       "Cup_Depth_Pct": 15.19,
@@ -5362,8 +5174,8 @@
     },
     {
       "Symbol": "ENRIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3334.0,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-10-05",
       "Cup_Depth_Pct": 20.54,
@@ -5374,8 +5186,8 @@
     },
     {
       "Symbol": "SIEMENS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3745.0,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-11-13",
       "Cup_Depth_Pct": 23.35,
@@ -5386,8 +5198,8 @@
     },
     {
       "Symbol": "SOLARINDS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 20310.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-03",
       "Cup_Depth_Pct": 18.59,
@@ -5398,8 +5210,8 @@
     },
     {
       "Symbol": "SBIN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1131.1,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-07-21",
       "Cup_Depth_Pct": 16.69,
@@ -5410,8 +5222,8 @@
     },
     {
       "Symbol": "SAIL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 161.63,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 16.91,
@@ -5422,8 +5234,8 @@
     },
     {
       "Symbol": "SUNPHARMA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1890.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 13.39,
@@ -5434,8 +5246,8 @@
     },
     {
       "Symbol": "SUPREMEIND",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3242.2,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-21",
       "Cup_Depth_Pct": 11.86,
@@ -5446,8 +5258,8 @@
     },
     {
       "Symbol": "SUZLON",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 35.83,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-06-19",
       "Cup_Depth_Pct": 11.63,
@@ -5458,8 +5270,8 @@
     },
     {
       "Symbol": "SWIGGY",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 194.51,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-23",
       "Cup_Depth_Pct": 14.31,
@@ -5470,8 +5282,8 @@
     },
     {
       "Symbol": "TVSMOTOR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4412.3,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 16.56,
@@ -5482,32 +5294,32 @@
     },
     {
       "Symbol": "TATACAP",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 342.2,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 21.34,
       "Cup_Duration_Days": 77.0,
       "Rim_Difference_Pct": 4.23,
-      "Current_Stage": "HANDLE DEVELOPING",
-      "Message": "Post-rim pullback is within acceptable handle parameters."
+      "Current_Stage": "NO CURRENT VALID PATTERN",
+      "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "TATACOMM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
-      "Cup_Candidates": 3,
-      "Latest_Right_Rim": "2025-09-18",
-      "Cup_Depth_Pct": 16.42,
-      "Cup_Duration_Days": 78.0,
-      "Rim_Difference_Pct": 4.04,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1722.5,
+      "Cup_Candidates": 4,
+      "Latest_Right_Rim": "2026-11-17",
+      "Cup_Depth_Pct": 13.98,
+      "Cup_Duration_Days": 33.0,
+      "Rim_Difference_Pct": 0.32,
       "Current_Stage": "NO CURRENT VALID PATTERN",
       "Message": "No fresh, valid Cup & Handle setup is currently available."
     },
     {
       "Symbol": "TCS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2536.7,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-23",
       "Cup_Depth_Pct": 18.54,
@@ -5518,8 +5330,8 @@
     },
     {
       "Symbol": "TATACONSUM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1111.1,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-05-12",
       "Cup_Depth_Pct": 15.0,
@@ -5530,8 +5342,8 @@
     },
     {
       "Symbol": "TMCV",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 422.9,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-12",
       "Cup_Depth_Pct": 22.25,
@@ -5542,8 +5354,8 @@
     },
     {
       "Symbol": "TMPV",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 264.95,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-04-22",
       "Cup_Depth_Pct": 25.31,
@@ -5554,8 +5366,8 @@
     },
     {
       "Symbol": "TATAPOWER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 326.0,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 11.77,
@@ -5566,8 +5378,8 @@
     },
     {
       "Symbol": "TATASTEEL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 161.6,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-11-09",
       "Cup_Depth_Pct": 14.8,
@@ -5578,8 +5390,8 @@
     },
     {
       "Symbol": "TECHM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 905.5,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-07-30",
       "Cup_Depth_Pct": 15.42,
@@ -5590,8 +5402,8 @@
     },
     {
       "Symbol": "TITAN",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 4607.5,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 18.85,
@@ -5602,8 +5414,8 @@
     },
     {
       "Symbol": "TORNTPHARM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 5067.0,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-05-25",
       "Cup_Depth_Pct": 13.65,
@@ -5614,8 +5426,8 @@
     },
     {
       "Symbol": "TRENT",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 3454.9,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-10-14",
       "Cup_Depth_Pct": 21.53,
@@ -5626,8 +5438,8 @@
     },
     {
       "Symbol": "TIINDIA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2245.5,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-05-29",
       "Cup_Depth_Pct": 13.44,
@@ -5638,8 +5450,8 @@
     },
     {
       "Symbol": "UPL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 561.15,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-10-15",
       "Cup_Depth_Pct": 19.38,
@@ -5650,8 +5462,8 @@
     },
     {
       "Symbol": "ULTRACEMCO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 12325.0,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-08-05",
       "Cup_Depth_Pct": 12.83,
@@ -5662,8 +5474,8 @@
     },
     {
       "Symbol": "UNIONBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 212.51,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-08-26",
       "Cup_Depth_Pct": 13.57,
@@ -5674,8 +5486,8 @@
     },
     {
       "Symbol": "UNITDSPR",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1441.6,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-07-07",
       "Cup_Depth_Pct": 13.09,
@@ -5686,8 +5498,8 @@
     },
     {
       "Symbol": "VBL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 425.75,
       "Cup_Candidates": 6,
       "Latest_Right_Rim": "2026-10-15",
       "Cup_Depth_Pct": 11.54,
@@ -5698,8 +5510,8 @@
     },
     {
       "Symbol": "VAML",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 398.75,
       "Cup_Candidates": 2,
       "Latest_Right_Rim": "2026-09-29",
       "Cup_Depth_Pct": 17.75,
@@ -5710,8 +5522,8 @@
     },
     {
       "Symbol": "VEDL",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 238.18,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-05",
       "Cup_Depth_Pct": 23.85,
@@ -5722,8 +5534,8 @@
     },
     {
       "Symbol": "VMM",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 93.29,
       "Cup_Candidates": 7,
       "Latest_Right_Rim": "2026-08-24",
       "Cup_Depth_Pct": 17.26,
@@ -5734,8 +5546,8 @@
     },
     {
       "Symbol": "IDEA",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 11.68,
       "Cup_Candidates": 4,
       "Latest_Right_Rim": "2026-09-09",
       "Cup_Depth_Pct": 17.86,
@@ -5746,8 +5558,8 @@
     },
     {
       "Symbol": "VOLTAS",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1179.0,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-06-22",
       "Cup_Depth_Pct": 22.06,
@@ -5758,8 +5570,8 @@
     },
     {
       "Symbol": "WAAREEENER",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 2356.0,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-02-11",
       "Cup_Depth_Pct": 22.85,
@@ -5770,8 +5582,8 @@
     },
     {
       "Symbol": "WIPRO",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 192.79,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-11",
       "Cup_Depth_Pct": 18.06,
@@ -5782,8 +5594,8 @@
     },
     {
       "Symbol": "YESBANK",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 17.64,
       "Cup_Candidates": 3,
       "Latest_Right_Rim": "2026-09-16",
       "Cup_Depth_Pct": 15.36,
@@ -5794,8 +5606,8 @@
     },
     {
       "Symbol": "ZYDUSLIFE",
-      "Current_Date": "2026-11-30",
-      "Current_Close": NaN,
+      "Current_Date": "2026-12-02",
+      "Current_Close": 1198.9,
       "Cup_Candidates": 5,
       "Latest_Right_Rim": "2026-11-04",
       "Cup_Depth_Pct": 11.25,
